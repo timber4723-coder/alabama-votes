@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Member · Alabama in Congress</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">Alabama in Congress</a>
+      <nav class="nav"><a href="./">Members</a><a href="recent.html">Votes</a><a href="learn.html">How it works</a><a href="./#about">About</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <a class="back" href="./">← All members</a>
+    <div id="status" class="notice" hidden></div>
+
+    <section id="profile" class="profile"></section>
+
+    <nav id="tabs" class="tabs" role="tablist" hidden>
+      <button role="tab" data-tab="overview">Overview</button>
+      <button role="tab" data-tab="votes">Votes</button>
+      <button role="tab" data-tab="bills">Bills</button>
+      <button role="tab" data-tab="money">Money</button>
+    </nav>
+
+    <!-- OVERVIEW -->
+    <section id="tab-overview" class="panel" hidden>
+      <div id="stats" class="stats"></div>
+      <div id="contact"></div>
+      <div id="committees"></div>
+      <div id="agree"></div>
+    </section>
+
+    <!-- VOTES -->
+    <section id="tab-votes" class="panel" hidden>
+      <div id="topics-section" hidden>
+        <h2>Filter by topic</h2>
+        <div id="topics" class="chips"></div>
+      </div>
+      <h2>Voting record</h2>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search bills or descriptions" aria-label="Search votes">
+        <select id="filter" aria-label="Filter votes">
+          <option value="all">All votes</option>
+          <option value="Yea">Voted Yea</option>
+          <option value="Nay">Voted Nay</option>
+          <option value="missed">Missed</option>
+          <option value="against">Against own party</option>
+        </select>
+      </div>
+      <p id="count" class="muted small"></p>
+      <ol id="votes" class="votes"></ol>
+      <button id="more" class="more" hidden>Show more</button>
+    </section>
+
+    <!-- BILLS -->
+    <section id="tab-bills" class="panel" hidden>
+      <h2>Bills they sponsored</h2>
+      <p id="bills-summary" class="muted small"></p>
+      <div class="filters">
+        <select id="bill-filter" aria-label="Filter bills">
+          <option value="all">All sponsored bills</option>
+          <option value="law">Became law</option>
+        </select>
+      </div>
+      <ol id="bills" class="votes"></ol>
+      <button id="bills-more" class="more" hidden>Show more</button>
+    </section>
+
+    <!-- MONEY -->
+    <section id="tab-money" class="panel" hidden></section>
+
+    <p class="muted small"><a href="./#about">How these numbers work</a></p>
+  </main>
+
+  <footer class="wrap muted small site-footer">
+    <div>Independent nonpartisan project · Data from official public records</div>
+    <div id="footer-links"></div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script>AlVotes.renderMember();</script>
+</body>
+</html>

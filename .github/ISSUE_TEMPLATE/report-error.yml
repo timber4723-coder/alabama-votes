@@ -1,0 +1,40 @@
+name: Report an error
+description: Something on the site looks wrong or out of date
+title: "Error: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep this site accurate. Every vote, bill and number should match an official record. Tell us where it doesn't.
+  - type: input
+    id: page
+    attributes:
+      label: Page with the error
+      description: The page address (filled in automatically if you used the link on the site)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: For example, "Rep. X's vote on H.R. 123 shows Yea, but the official record says Nay."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source showing the correct information
+      description: A link to clerk.house.gov, senate.gov, congress.gov, fec.gov, or another official source, if you have one
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of information?
+      options:
+        - A vote or vote total
+        - Member info (contact, committee, photo)
+        - A bill or its status
+        - Campaign money
+        - A calculated number (party-line %, missed votes, etc.)
+        - The "How it works" page or a vote explanation
+        - Something else

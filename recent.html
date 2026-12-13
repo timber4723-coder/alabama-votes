@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Votes · Alabama in Congress</title>
+  <meta name="description" content="The latest House and Senate roll-call votes, what each was for, and how Alabama's delegation voted.">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="alternate" type="application/rss+xml" title="Alabama in Congress: Recent votes" href="data/feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">Alabama in Congress</a>
+      <nav class="nav"><a href="./">Members</a><a href="recent.html" aria-current="page">Votes</a><a href="learn.html">How it works</a><a href="./#about">About</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="page-title">Votes</h1>
+    <div id="status" class="notice" hidden></div>
+
+    <nav id="vote-tabs" class="tabs two" role="tablist">
+      <button role="tab" data-tab="recent" class="on">Recent</button>
+      <button role="tab" data-tab="issues">By issue</button>
+    </nav>
+
+    <!-- RECENT -->
+    <section id="tab-recent" class="panel">
+      <p class="muted small">The newest roll-call votes in Congress, what each one was for, and how Alabama's members voted. Tap a bill number for its full text and summary on Congress.gov. New to this? <a href="learn.html">How it works</a>.</p>
+      <p id="updated" class="muted small"></p>
+      <p class="feed-link"><a href="data/feed.xml">Follow new votes (RSS feed)</a> <span class="muted small">for feed reader apps or a Discord bot</span></p>
+
+      <div id="chamber-filter" class="chips">
+        <button class="chip on" data-ch="all">Both chambers</button>
+        <button class="chip" data-ch="senate">Senate</button>
+        <button class="chip" data-ch="house">House</button>
+      </div>
+
+      <ol id="recent" class="votes"></ol>
+      <button id="more" class="more" hidden>Show more</button>
+
+      <p class="muted small">The plain-English description explains the <em>type</em> of vote (final passage, amendment, procedural motion, etc.). The official question and record are always shown alongside it. <a href="learn.html#vote-types">See all vote types explained</a>.</p>
+    </section>
+
+    <!-- BY ISSUE -->
+    <section id="tab-issues" class="panel" hidden>
+      <p class="small">Search a topic to see every bill on it that got a recorded vote since 2023, what the bill does, and how each Alabama member voted.</p>
+      <div class="box neutral-note small">
+        <b>How topics are chosen:</b> not by this site. Topics are the official subject terms that nonpartisan analysts at the Library of Congress assign to every bill. Searching "gun rights" or "gun control," "pro-life" or "pro-choice," shows exactly the same results. Votes aren't labeled for or against anything. Each one shows what the bill does, in the Library of Congress's own summary, so you can judge for yourself.
+      </div>
+
+      <div class="filters issue-search">
+        <input id="issue-q" type="search" placeholder="Search a topic, like guns, abortion, taxes, veterans" aria-label="Search topics" autocomplete="off">
+      </div>
+      <div id="issue-matches" class="chips"></div>
+
+      <details id="issue-browse" class="box browse">
+        <summary>Browse all topics</summary>
+        <div class="browse-sort small">Sort:
+          <button class="linklike on" data-sort="name">A–Z</button> ·
+          <button class="linklike" data-sort="votes">Most votes</button>
+        </div>
+        <ul id="issue-all" class="issue-all"></ul>
+      </details>
+
+      <div id="issue-view" hidden>
+        <h2 id="issue-title"></h2>
+        <p id="issue-meta" class="muted small"></p>
+        <label class="toggle small"><input type="checkbox" id="issue-all-votes"> Include procedural and amendment votes</label>
+        <ol id="issue-bills" class="votes"></ol>
+        <p id="issue-hidden" class="muted small"></p>
+        <button id="issue-more" class="more" hidden>Show more</button>
+      </div>
+
+      <details class="box limits small">
+        <summary><b>What this can't show</b></summary>
+        <ul>
+          <li><b>Amendments aren't tagged with topics</b> by the Library of Congress. An amendment about guns or abortion added to a bigger bill shows up under that bill's topics, so turn on "Include procedural and amendment votes" to see those.</li>
+          <li><b>Big bills cover many topics.</b> Bills flagged "covers many topics" may have been voted on mostly for other reasons.</li>
+          <li><b>New bills take time to tag.</b> Very recent votes may not appear under a topic yet.</li>
+          <li><b>Only recorded votes</b> are included. Voice votes don't record who voted which way.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="wrap muted small site-footer">
+    <div>Independent nonpartisan project · Data from official public records</div>
+    <div id="footer-links"></div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script>AlVotes.renderRecent(); AlVotes.initVoteTabs();</script>
+</body>
+</html>

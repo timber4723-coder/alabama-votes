@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alabama in Congress: Voting Records</title>
+  <meta name="description" content="How Alabama's U.S. Senators and Representatives vote: roll-call votes, party-line voting, and missed votes, from official House and Senate records.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">Alabama in Congress</a>
+      <nav class="nav"><a href="./">Members</a><a href="recent.html">Votes</a><a href="learn.html">How it works</a><a href="./#about">About</a></nav>
+      <p class="tagline">How Alabama's senators and representatives vote, from official House and Senate records.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="updated" class="muted small"></p>
+    <div id="status" class="notice" hidden></div>
+
+    <section>
+      <h2>U.S. Senate</h2>
+      <div id="senate" class="grid"></div>
+    </section>
+
+    <section>
+      <h2>U.S. House</h2>
+      <div id="house" class="grid"></div>
+    </section>
+
+    <p class="chain-link box"><a href="learn.html#chain"><b>Who's in charge of Congress?</b></a> <span class="muted small">See the chain of command, from the top leaders down to Alabama's members.</span></p>
+
+    <section id="latest-section" hidden>
+      <h2>Latest votes</h2>
+      <ol id="latest" class="votes"></ol>
+      <p><a href="recent.html">See all recent votes →</a></p>
+    </section>
+
+    <section id="about" class="about">
+      <h2>How these numbers work</h2>
+      <dl>
+        <dt>Roll-call votes</dt>
+        <dd>Every recorded vote where each member's position is listed by name. Voice votes aren't recorded by name, so they aren't included. Votes go back to January 2023.</dd>
+        <dt>Party-line %</dt>
+        <dd>Counts only <em>party-unity votes</em>, where most Republicans voted one way and most Democrats voted the other. It's the share of those votes where the member sided with the majority of their own party. Higher doesn't mean better or worse. It only shows how often they vote with their party. This site calculates it from the official votes. Other trackers may define it a little differently, so their numbers may not match exactly.</dd>
+        <dt>Missed votes %</dt>
+        <dd>The share of roll-call votes held while the member was in office where they're recorded as "Not Voting." Absences can be for illness, family, or official business.</dd>
+        <dt>Topics</dt>
+        <dd>Each bill's official policy area as assigned by the Library of Congress on Congress.gov. Votes with no bill (like quorum calls or electing a Speaker) are listed as "Procedural." Senate confirmation votes are listed as "Nominations."</dd>
+        <dt>Votes the same way as</dt>
+        <dd>For two members of the same chamber: of the votes where both voted Yea or Nay, the share where they voted the same way.</dd>
+        <dt>Bills sponsored</dt>
+        <dd>Bills and resolutions the member introduced as the main sponsor since 2023, from Congress.gov. Most bills from every member never get a vote.</dd>
+        <dt>Campaign money</dt>
+        <dd>Totals the member's own campaign committee reports to the Federal Election Commission. Outside spending by super PACs isn't included, because it doesn't go through the campaign.</dd>
+        <dt>Votes by issue</dt>
+        <dd>Topics are the official Legislative Subject Terms that nonpartisan analysts at the Library of Congress's Congressional Research Service assign to each bill. This site doesn't choose which bills belong to a topic. Common search words from different viewpoints, like "gun control" and "gun rights," lead to the same official topic. Votes are never labeled as for or against an issue. Each bill shows the Library of Congress's own summary instead. By default only final votes are shown. Amendments aren't tagged with topics by the Library of Congress, so they appear under their parent bill.</dd>
+        <dt>Plain-English vote descriptions</dt>
+        <dd>The short "What this type of vote means" notes are written by this site, not taken from an official source. They're matched to each vote's official question, and the official wording and record are always shown alongside them.</dd>
+        <dt>Sources</dt>
+        <dd>
+          House votes: <a href="https://clerk.house.gov/Votes">Office of the Clerk, U.S. House</a>.
+          Senate votes: <a href="https://www.senate.gov/legislative/votes_new.htm">U.S. Senate</a>.
+          Bill details and sponsored bills: <a href="https://www.congress.gov/">Congress.gov</a>.
+          Campaign money: <a href="https://www.fec.gov/data/">Federal Election Commission</a>.
+          Member info, contacts, committees and photos: <a href="https://github.com/unitedstates/congress-legislators">congress-legislators</a>, a public-domain dataset that volunteers maintain from official House and Senate sources. It's widely used, but it can lag a few days or weeks behind changes, especially at the start of a new Congress.
+          Data updates automatically every night.
+        </dd>
+      </dl>
+      <h3>Corrections</h3>
+      <p class="small">Accuracy matters more than anything else here. If something looks wrong, use <em>Report an error</em> at the bottom of any page, and include a link to the official record if you can. Fixes are made in public: the site's code, data and every change ever made are open to anyone through the links at the bottom of each page.</p>
+      <p class="muted small">This is an independent site. It isn't affiliated with any member of Congress, party, or campaign. Every vote links to its official record so you can check it yourself.</p>
+    </section>
+  </main>
+
+  <footer class="wrap muted small site-footer">
+    <div>Independent nonpartisan project · Data from official public records</div>
+    <div id="footer-links"></div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script>AlVotes.renderIndex(); AlVotes.renderLatest(3);</script>
+</body>
+</html>
