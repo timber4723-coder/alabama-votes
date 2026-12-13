@@ -48,6 +48,7 @@ PHOTO_URL ="https://unitedstates.github.io/images/congress/225x275/{}.jpg"
 HOUSE_XML = "https://clerk.house.gov/evs/{year}/roll{n:03d}.xml"
 HOUSE_PAGE = "https://clerk.house.gov/Votes/{year}{n}"
 SENATE_XML = "https://www.senate.gov/legislative/LIS/roll_call_votes/vote{c}{s}/vote_{c}_{s}_{n:05d}.xml"
+SENATE_MENU = "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_{c}_{s}.xml"
 SENATE_PAGE = "https://www.senate.gov/legislative/LIS/roll_call_votes/vote{c}{s}/vote_{c}_{s}_{n:05d}.htm"
 BILL_API = "https://api.congress.gov/v3/bill/{c}/{t}/{n}?format=json&api_key={k}"
 SUBJECTS_API = "https://api.congress.gov/v3/bill/{c}/{t}/{n}/subjects?format=json&limit=250&api_key={k}"
@@ -206,9 +207,26 @@ def parse_house(xml_bytes, year, n):
     return summarize(rec, votes)
 
 
+class BadResponse(Exception):
+    """The server answered, but not with a valid vote record (e.g. a 'slow down' page). Retry later."""
+
+
+def fetch_vote(url, parser, year, n, attempts=3):
+    """Return a parsed vote, None if it truly doesn't exist (404), or raise BadResponse."""
+    for i in range(attempts):
+        body = fetch(url)
+        if body is None:
+            return None
+        rec = parser(body, year, n)
+        if rec is not None:
+            return rec
+        if i < attempts - 1:
+            time.sleep(15 * (i + 1))   # back off, then try again
+    raise BadResponse(f"no valid vote record after {attempts} tries")
+
+
 def fetch_house(year, n):
-    body = fetch(HOUSE_XML.format(year=year, n=n))
-    return parse_house(body, year, n) if body else None
+    return fetch_vote(HOUSE_XML.format(year=year, n=n), parse_house, year, n)
 
 
 # ---------------------------------------------------------------- Senate
@@ -250,42 +268,100 @@ def parse_senate(xml_bytes, year, n):
 
 def fetch_senate(year, n):
     c, s = congress_session(year)
-    body = fetch(SENATE_XML.format(c=c, s=s, n=n))
-    return parse_senate(body, year, n) if body else None
+    return fetch_vote(SENATE_XML.format(c=c, s=s, n=n), parse_senate, year, n)
+
+
+def senate_vote_count(year):
+    """Highest roll call number in the Senate's official vote list for that year's session, or None."""
+    c, s = congress_session(year)
+    try:
+        body = fetch(SENATE_MENU.format(c=c, s=s))
+        if not body:
+            return None
+        root = ET.fromstring(body)
+        nums = [int(x.text) for x in root.iter("vote_number") if (x.text or "").strip().isdigit()]
+        return max(nums) if nums else None
+    except Exception as e:
+        log(f"  Senate {year}: couldn't read official vote list ({type(e).__name__}); counting until the end instead")
+        return None
 
 
 # ---------------------------------------------------------------- incremental update
-def update_chamber(name, fetcher, cache_path):
+def update_chamber(name, fetcher, cache_path, count_fn=None):
+    """Download new roll calls. Votes that fail (server hiccups) go on a retry list for the next run,
+    so one bad response never stops the rest from downloading."""
     votes = load_json(cache_path, [])
     have = {v["id"] for v in votes}
+    pending_path = CACHE / f"pending-{name.lower()}.json"
+    pending = {tuple(k.split(":")[:2]): v for k, v in load_json(pending_path, {}).items()}  # (year, n) -> tries
+    pending = {(int(y), int(n)): t for (y, n), t in pending.items()}
+
+    def add(rec):
+        if rec["id"] not in have:
+            votes.append(rec)
+            have.add(rec["id"])
+            return 1
+        return 0
+
+    # 1. retry anything that failed before
+    for (year, n), tries in sorted(pending.items()):
+        try:
+            rec = fetcher(year, n)
+        except Exception:
+            rec = False
+        if rec:
+            add(rec)
+            del pending[(year, n)]
+        elif tries + 1 >= 7:
+            log(f"  {name} {year} roll {n}: gave up after 7 nights (check the official record)")
+            del pending[(year, n)]
+        else:
+            pending[(year, n)] = tries + 1
+
     last = {}
     for v in votes:
         last[v["y"]] = max(last.get(v["y"], 0), v["n"])
     this_year = dt.date.today().year
     for year in range(START_YEAR, this_year + 1):
         n = last.get(year, 0) + 1
-        misses = added = 0
-        while misses < MAX_MISSES:
+        official_max = count_fn(year) if count_fn else None
+        added = misses = errors = 0
+        while True:
+            if official_max is not None:
+                if n > official_max:
+                    break
+            elif misses >= MAX_MISSES:
+                break
+            if errors >= 5:
+                log(f"  {name} {year}: server not responding properly; will continue next run")
+                break
             try:
                 rec = fetcher(year, n)
-            except Exception as e:  # network trouble: keep what we have, try again next run
-                log(f"  {name} {year} roll {n}: stopped ({type(e).__name__}: {e})")
-                break
+            except Exception as e:
+                log(f"  {name} {year} roll {n}: will retry next run ({type(e).__name__})")
+                pending.setdefault((year, n), 0)
+                errors += 1
+                n += 1
+                continue
+            errors = 0
             if rec is None:
                 misses += 1
+                if official_max is not None:      # listed officially but not posted yet: retry later
+                    pending.setdefault((year, n), 0)
             else:
                 misses = 0
-                if rec["id"] not in have:
-                    votes.append(rec)
-                    have.add(rec["id"])
-                    added += 1
-                    if added % 100 == 0:
-                        log(f"  {name} {year}: {added} new so far...")
-                        save_json(cache_path, votes)
+                added += add(rec)
+                if added and added % 100 == 0:
+                    log(f"  {name} {year}: {added} new so far...")
+                    save_json(cache_path, votes)
             n += 1
-        log(f"{name} {year}: {added} new votes")
+        log(f"{name} {year}: {added} new votes" + (f" (official count: {official_max})" if official_max else ""))
         if added:
             save_json(cache_path, votes)
+    save_json(cache_path, votes)
+    save_json(pending_path, {f"{y}:{n}": t for (y, n), t in pending.items()}, compact=False)
+    if pending:
+        log(f"{name}: {len(pending)} vote(s) queued to retry next run")
     return votes
 
 
@@ -595,8 +671,9 @@ def load_fec(m):
             continue
         for r in json.loads(raw).get("results", []) or []:
             if (r.get("receipts") or 0) > 0:
-                if not best or (r.get("cycle") or 0) > best["cycle"]:
-                    best = {"cycle": r.get("cycle"), "candidateId": cid, "raw": r}
+                cycle = r.get("cycle") or r.get("candidate_election_year") or r.get("election_year") or 0
+                if not best or cycle > (best["cycle"] or 0):
+                    best = {"cycle": cycle or None, "candidateId": cid, "raw": r}
                 break
     if not best:
         return None
@@ -617,8 +694,8 @@ def load_fec(m):
         "fecUrl": FEC_PAGE.format(id=best["candidateId"]),
         "raised": receipts, "spent": num("disbursements"),
         "cash": num("last_cash_on_hand_end_period"),
-        "from": r.get("coverage_start_date", "")[:10] or None,
-        "to": r.get("coverage_end_date", "")[:10] or None,
+        "from": (r.get("coverage_start_date") or "")[:10] or None,
+        "to": (r.get("coverage_end_date") or "")[:10] or None,
         "sources": sources,
     }
 
@@ -903,7 +980,7 @@ def main():
     log(f"  {len(members)} members")
 
     house = update_chamber("House", fetch_house, CACHE / "house.json")
-    senate = update_chamber("Senate", fetch_senate, CACHE / "senate.json")
+    senate = update_chamber("Senate", fetch_senate, CACHE / "senate.json", senate_vote_count)
 
     bills = load_json(CACHE / "bills.json", {})
     update_bills(bills, house + senate)
