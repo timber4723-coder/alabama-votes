@@ -1,0 +1,1488 @@
+{
+  "updated": "2026-12-13T19:08+00:00",
+  "since": 2023,
+  "houseVotes": 1958,
+  "senateVotes": 1514,
+  "members": [
+    {
+      "id": "B001319",
+      "voteId": "S416",
+      "name": "Katie Boyd Britt",
+      "last": "Britt",
+      "chamber": "senate",
+      "district": null,
+      "party": "Republican",
+      "partyLetter": "R",
+      "termStart": "2023-01-03",
+      "termEnd": "2029-01-03",
+      "website": "https://www.britt.senate.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/B001319.jpg",
+      "contact": {
+        "phone": "202-224-5744",
+        "address": "416 Russell Senate Office Building Washington DC 20510",
+        "contactForm": "https://www.britt.senate.gov/contact/"
+      },
+      "stats": {
+        "total": 1514,
+        "cast": 1462,
+        "missed": 52,
+        "missedPct": 3.4,
+        "partyVotes": 1259,
+        "withParty": 1254,
+        "partyLinePct": 99.6,
+        "firstVote": "2023-01-23",
+        "lastVote": "2026-06-05",
+        "topics": {
+          "Nominations": 835,
+          "Procedural": 243,
+          "Economics and Public Finance": 122,
+          "International Affairs": 43,
+          "Armed Forces and National Security": 23,
+          "Transportation and Public Works": 22,
+          "Public Lands and Natural Resources": 21,
+          "Environmental Protection": 20,
+          "Finance and Financial Sector": 18,
+          "Congress": 16,
+          "Energy": 15,
+          "Immigration": 13,
+          "Government Operations and Politics": 12,
+          "Taxation": 8,
+          "Crime and Law Enforcement": 7,
+          "Foreign Trade and International Finance": 7,
+          "Health": 6,
+          "Education": 4,
+          "Social Welfare": 4,
+          "Housing and Community Development": 4,
+          "Emergency Management": 3,
+          "Agriculture and Food": 3,
+          "Labor and Employment": 2,
+          "Animals": 2,
+          "Treaties": 2,
+          "Commerce": 2,
+          "Science, Technology, Communications": 2,
+          "Civil Rights and Liberties, Minority Issues": 1,
+          "Water Resources Development": 1,
+          "Sports and Recreation": 1
+        }
+      },
+      "agree": [
+        {
+          "id": "T000278",
+          "pct": 95.9,
+          "n": 1367
+        }
+      ],
+      "committees": [
+        {
+          "name": "Commission on Security and Cooperation in Europe",
+          "title": null,
+          "subs": []
+        },
+        {
+          "name": "Senate Committee on Appropriations",
+          "title": null,
+          "subs": [
+            {
+              "name": "Commerce, Justice, Science, and Related Agencies",
+              "title": null
+            },
+            {
+              "name": "Energy and Water Development",
+              "title": null
+            },
+            {
+              "name": "Department of Homeland Security",
+              "title": "Chairman"
+            },
+            {
+              "name": "Departments of Labor, Health and Human Services, and Education, and Related Agencies",
+              "title": null
+            },
+            {
+              "name": "State, Foreign Operations, and Related Programs",
+              "title": null
+            },
+            {
+              "name": "Transportation, Housing and Urban Development, and Related Agencies",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "Senate Committee on Banking, Housing, and Urban Affairs",
+          "title": null,
+          "subs": [
+            {
+              "name": "Financial Institutions and Consumer Protection",
+              "title": null
+            },
+            {
+              "name": "Housing, Transportation, and Community Development",
+              "title": "Chairman"
+            },
+            {
+              "name": "Securities, Insurance, and Investment",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "Senate Committee on Rules and Administration",
+          "title": null,
+          "subs": []
+        },
+        {
+          "name": "Senate Committee on the Judiciary",
+          "title": null,
+          "subs": [
+            {
+              "name": "Antitrust, Competition Policy, and Consumer Rights",
+              "title": null
+            },
+            {
+              "name": "Crime and Counterterrorism",
+              "title": null
+            },
+            {
+              "name": "Border Security and Immigration",
+              "title": null
+            },
+            {
+              "name": "Intellectual Property",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "S2AL00145",
+        "fecUrl": "https://www.fec.gov/data/candidate/S2AL00145/",
+        "raised": 11452928.7,
+        "spent": 9744197.22,
+        "cash": 1708731.48,
+        "from": "2021-03-17",
+        "to": "2022-12-31",
+        "sources": [
+          [
+            "Individual donors",
+            9080849.3
+          ],
+          [
+            "PACs and other committees",
+            1605560.0
+          ],
+          [
+            "Party committees",
+            51200.0
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            715319.4
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 51,
+        "law": 2
+      }
+    },
+    {
+      "id": "T000278",
+      "voteId": "S412",
+      "name": "Tommy Tuberville",
+      "last": "Tuberville",
+      "chamber": "senate",
+      "district": null,
+      "party": "Republican",
+      "partyLetter": "R",
+      "termStart": "2021-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://www.tuberville.senate.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/T000278.jpg",
+      "contact": {
+        "phone": "202-224-4124",
+        "address": "455 Russell Senate Office Building Washington DC 20510",
+        "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
+      },
+      "stats": {
+        "total": 1514,
+        "cast": 1414,
+        "missed": 100,
+        "missedPct": 6.6,
+        "partyVotes": 1217,
+        "withParty": 1213,
+        "partyLinePct": 99.7,
+        "firstVote": "2023-01-23",
+        "lastVote": "2026-06-05",
+        "topics": {
+          "Nominations": 795,
+          "Procedural": 243,
+          "Economics and Public Finance": 124,
+          "International Affairs": 39,
+          "Armed Forces and National Security": 23,
+          "Environmental Protection": 22,
+          "Transportation and Public Works": 22,
+          "Public Lands and Natural Resources": 18,
+          "Finance and Financial Sector": 18,
+          "Energy": 14,
+          "Congress": 13,
+          "Immigration": 12,
+          "Government Operations and Politics": 11,
+          "Taxation": 8,
+          "Crime and Law Enforcement": 7,
+          "Foreign Trade and International Finance": 7,
+          "Health": 7,
+          "Education": 4,
+          "Social Welfare": 4,
+          "Labor and Employment": 3,
+          "Emergency Management": 3,
+          "Agriculture and Food": 3,
+          "Housing and Community Development": 3,
+          "Animals": 2,
+          "Treaties": 2,
+          "Commerce": 2,
+          "Science, Technology, Communications": 2,
+          "Civil Rights and Liberties, Minority Issues": 1,
+          "Water Resources Development": 1,
+          "Sports and Recreation": 1
+        }
+      },
+      "agree": [
+        {
+          "id": "B001319",
+          "pct": 95.9,
+          "n": 1367
+        }
+      ],
+      "committees": [
+        {
+          "name": "Senate Committee on Agriculture, Nutrition, and Forestry",
+          "title": null,
+          "subs": [
+            {
+              "name": "Commodities, Derivatives, Risk Management, and Trade",
+              "title": null
+            },
+            {
+              "name": "Food and Nutrition, Specialty Crops, Organics, and Research",
+              "title": null
+            },
+            {
+              "name": "Rural Development, Energy, and Credit",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "Senate Committee on Armed Services",
+          "title": null,
+          "subs": [
+            {
+              "name": "Personnel",
+              "title": "Chairman"
+            },
+            {
+              "name": "Seapower",
+              "title": null
+            },
+            {
+              "name": "Strategic Forces",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "Senate Committee on Health, Education, Labor, and Pensions",
+          "title": null,
+          "subs": [
+            {
+              "name": "Education and the American Family",
+              "title": "Chairman"
+            },
+            {
+              "name": "Employment and Workplace Safety",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "Senate Committee on Veterans' Affairs",
+          "title": null,
+          "subs": []
+        },
+        {
+          "name": "Senate Special Committee on Aging",
+          "title": null,
+          "subs": []
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "S0AL00230",
+        "fecUrl": "https://www.fec.gov/data/candidate/S0AL00230/",
+        "raised": 9605815.13,
+        "spent": 9432335.29,
+        "cash": 173479.84,
+        "from": "2019-01-01",
+        "to": "2020-12-31",
+        "sources": [
+          [
+            "Individual donors",
+            7699666.71
+          ],
+          [
+            "PACs and other committees",
+            777079.11
+          ],
+          [
+            "Party committees",
+            47350.0
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            1081719.31
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 65,
+        "law": 0
+      }
+    },
+    {
+      "id": "M001212",
+      "voteId": "M001212",
+      "name": "Barry Moore",
+      "last": "Moore",
+      "chamber": "house",
+      "district": 1,
+      "party": "Republican",
+      "partyLetter": "R",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://barrymoore.house.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/M001212.jpg",
+      "contact": {
+        "phone": "202-225-2901",
+        "address": "1511 Longworth House Office Building Washington DC 20515-0101",
+        "contactForm": null
+      },
+      "stats": {
+        "total": 1958,
+        "cast": 1931,
+        "missed": 27,
+        "missedPct": 1.4,
+        "partyVotes": 1331,
+        "withParty": 1320,
+        "partyLinePct": 99.2,
+        "firstVote": "2023-01-03",
+        "lastVote": "2026-12-11",
+        "topics": {
+          "Economics and Public Finance": 338,
+          "Congress": 337,
+          "Armed Forces and National Security": 183,
+          "Energy": 148,
+          "International Affairs": 147,
+          "Government Operations and Politics": 99,
+          "Crime and Law Enforcement": 73,
+          "Finance and Financial Sector": 62,
+          "Environmental Protection": 51,
+          "Public Lands and Natural Resources": 48,
+          "Education": 47,
+          "Immigration": 43,
+          "Transportation and Public Works": 41,
+          "Procedural": 37,
+          "Commerce": 36,
+          "Emergency Management": 35,
+          "Health": 33,
+          "Science, Technology, Communications": 27,
+          "Taxation": 24,
+          "Labor and Employment": 21,
+          "Agriculture and Food": 16,
+          "Law": 14,
+          "Foreign Trade and International Finance": 11,
+          "Native Americans": 11,
+          "Civil Rights and Liberties, Minority Issues": 10,
+          "Animals": 8,
+          "Families": 8,
+          "Arts, Culture, Religion": 7,
+          "Water Resources Development": 5,
+          "Social Welfare": 5,
+          "Housing and Community Development": 3,
+          "Other": 3
+        }
+      },
+      "agree": [
+        {
+          "id": "P000609",
+          "pct": 93.3,
+          "n": 1874
+        },
+        {
+          "id": "S001220",
+          "pct": 90.1,
+          "n": 1873
+        },
+        {
+          "id": "A000055",
+          "pct": 87.5,
+          "n": 1862
+        },
+        {
+          "id": "R000575",
+          "pct": 86.5,
+          "n": 1850
+        },
+        {
+          "id": "F000481",
+          "pct": 29.3,
+          "n": 680
+        },
+        {
+          "id": "S001185",
+          "pct": 23.0,
+          "n": 1811
+        }
+      ],
+      "committees": [
+        {
+          "name": "House Committee on Agriculture",
+          "title": null,
+          "subs": [
+            {
+              "name": "Forestry and Horticulture",
+              "title": "Vice Chair"
+            },
+            {
+              "name": "General Farm Commodities, Risk Management, and Credit",
+              "title": null
+            },
+            {
+              "name": "Livestock, Dairy, and Poultry",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "House Committee on the Judiciary",
+          "title": null,
+          "subs": [
+            {
+              "name": "Immigration Integrity, Security, and Enforcement",
+              "title": null
+            },
+            {
+              "name": "Crime and Federal Government Surveillance",
+              "title": null
+            },
+            {
+              "name": "Oversight",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "H8AL02171",
+        "fecUrl": "https://www.fec.gov/data/candidate/H8AL02171/",
+        "raised": 1130187.3,
+        "spent": 1467853.12,
+        "cash": 125131.66,
+        "from": "2023-01-01",
+        "to": "2024-12-31",
+        "sources": [
+          [
+            "Individual donors",
+            649617.39
+          ],
+          [
+            "PACs and other committees",
+            389496.99
+          ],
+          [
+            "Party committees",
+            0.0
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            91072.92
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 54,
+        "law": 2
+      }
+    },
+    {
+      "id": "F000481",
+      "voteId": "F000481",
+      "name": "Shomari Figures",
+      "last": "Figures",
+      "chamber": "house",
+      "district": 2,
+      "party": "Democrat",
+      "partyLetter": "D",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://figures.house.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/F000481.jpg",
+      "contact": {
+        "phone": "202-225-4931",
+        "address": "225 Cannon House Office Building Washington DC 20515-0102",
+        "contactForm": null
+      },
+      "stats": {
+        "total": 717,
+        "cast": 704,
+        "missed": 13,
+        "missedPct": 1.8,
+        "partyVotes": 484,
+        "withParty": 455,
+        "partyLinePct": 94.0,
+        "firstVote": "2025-01-03",
+        "lastVote": "2026-12-11",
+        "topics": {
+          "Congress": 173,
+          "Economics and Public Finance": 71,
+          "Armed Forces and National Security": 62,
+          "Energy": 39,
+          "Crime and Law Enforcement": 34,
+          "Environmental Protection": 33,
+          "Public Lands and Natural Resources": 29,
+          "Government Operations and Politics": 28,
+          "International Affairs": 27,
+          "Finance and Financial Sector": 27,
+          "Commerce": 26,
+          "Immigration": 17,
+          "Education": 16,
+          "Agriculture and Food": 15,
+          "Labor and Employment": 13,
+          "Science, Technology, Communications": 12,
+          "Transportation and Public Works": 8,
+          "Taxation": 8,
+          "Health": 8,
+          "Procedural": 7,
+          "Emergency Management": 7,
+          "Law": 7,
+          "Native Americans": 6,
+          "Civil Rights and Liberties, Minority Issues": 5,
+          "Families": 5,
+          "Animals": 4,
+          "Social Welfare": 3,
+          "Foreign Trade and International Finance": 3,
+          "Housing and Community Development": 3,
+          "Arts, Culture, Religion": 3,
+          "Other": 3,
+          "Water Resources Development": 2
+        }
+      },
+      "agree": [
+        {
+          "id": "S001185",
+          "pct": 97.5,
+          "n": 688
+        },
+        {
+          "id": "R000575",
+          "pct": 35.2,
+          "n": 677
+        },
+        {
+          "id": "S001220",
+          "pct": 35.0,
+          "n": 685
+        },
+        {
+          "id": "A000055",
+          "pct": 34.9,
+          "n": 681
+        },
+        {
+          "id": "P000609",
+          "pct": 33.1,
+          "n": 691
+        },
+        {
+          "id": "M001212",
+          "pct": 29.3,
+          "n": 680
+        }
+      ],
+      "committees": [
+        {
+          "name": "House Committee on Agriculture",
+          "title": null,
+          "subs": [
+            {
+              "name": "Nutrition and Foreign Agriculture",
+              "title": null
+            },
+            {
+              "name": "Commodity Markets, Digital Assets, and Rural Development",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "House Committee on Transportation and Infrastructure",
+          "title": null,
+          "subs": [
+            {
+              "name": "Water Resources and Environment",
+              "title": null
+            },
+            {
+              "name": "Highways and Transit",
+              "title": null
+            },
+            {
+              "name": "Economic Development, Public Buildings, and Emergency Management",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "H4AL02170",
+        "fecUrl": "https://www.fec.gov/data/candidate/H4AL02170/",
+        "raised": 3221540.96,
+        "spent": 2851515.99,
+        "cash": 393133.84,
+        "from": "2025-01-01",
+        "to": "2026-11-23",
+        "sources": [
+          [
+            "Individual donors",
+            1396800.71
+          ],
+          [
+            "PACs and other committees",
+            1309735.65
+          ],
+          [
+            "Party committees",
+            9609.58
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            505395.02
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 26,
+        "law": 0
+      }
+    },
+    {
+      "id": "R000575",
+      "voteId": "R000575",
+      "name": "Mike Rogers",
+      "last": "Rogers",
+      "chamber": "house",
+      "district": 3,
+      "party": "Republican",
+      "partyLetter": "R",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://mikerogers.house.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/R000575.jpg",
+      "contact": {
+        "phone": "202-225-3261",
+        "address": "2469 Rayburn House Office Building Washington DC 20515-0103",
+        "contactForm": null
+      },
+      "stats": {
+        "total": 1958,
+        "cast": 1902,
+        "missed": 56,
+        "missedPct": 2.9,
+        "partyVotes": 1317,
+        "withParty": 1232,
+        "partyLinePct": 93.5,
+        "firstVote": "2023-01-03",
+        "lastVote": "2026-12-11",
+        "topics": {
+          "Congress": 330,
+          "Economics and Public Finance": 329,
+          "Armed Forces and National Security": 184,
+          "Energy": 145,
+          "International Affairs": 145,
+          "Government Operations and Politics": 95,
+          "Crime and Law Enforcement": 71,
+          "Finance and Financial Sector": 62,
+          "Environmental Protection": 54,
+          "Education": 47,
+          "Public Lands and Natural Resources": 47,
+          "Immigration": 43,
+          "Transportation and Public Works": 40,
+          "Commerce": 40,
+          "Procedural": 36,
+          "Health": 32,
+          "Emergency Management": 32,
+          "Science, Technology, Communications": 27,
+          "Taxation": 23,
+          "Labor and Employment": 21,
+          "Agriculture and Food": 17,
+          "Law": 13,
+          "Foreign Trade and International Finance": 11,
+          "Native Americans": 11,
+          "Civil Rights and Liberties, Minority Issues": 9,
+          "Animals": 8,
+          "Families": 8,
+          "Arts, Culture, Religion": 7,
+          "Water Resources Development": 5,
+          "Social Welfare": 4,
+          "Housing and Community Development": 3,
+          "Other": 3
+        }
+      },
+      "agree": [
+        {
+          "id": "A000055",
+          "pct": 96.2,
+          "n": 1832
+        },
+        {
+          "id": "S001220",
+          "pct": 95.1,
+          "n": 1845
+        },
+        {
+          "id": "P000609",
+          "pct": 92.0,
+          "n": 1845
+        },
+        {
+          "id": "M001212",
+          "pct": 86.5,
+          "n": 1850
+        },
+        {
+          "id": "F000481",
+          "pct": 35.2,
+          "n": 677
+        },
+        {
+          "id": "S001185",
+          "pct": 35.1,
+          "n": 1789
+        }
+      ],
+      "committees": [
+        {
+          "name": "House Committee on Armed Services",
+          "title": "Chair",
+          "subs": []
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "H2AL03032",
+        "fecUrl": "https://www.fec.gov/data/candidate/H2AL03032/",
+        "raised": 1656293.45,
+        "spent": 1638147.83,
+        "cash": 18145.62,
+        "from": "2001-05-01",
+        "to": "2002-12-31",
+        "sources": [
+          [
+            "Individual donors",
+            634928.37
+          ],
+          [
+            "PACs and other committees",
+            767267.61
+          ],
+          [
+            "Party committees",
+            128649.86
+          ],
+          [
+            "Candidate's own money",
+            5000.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            120447.61
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 19,
+        "law": 1
+      }
+    },
+    {
+      "id": "A000055",
+      "voteId": "A000055",
+      "name": "Robert B. Aderholt",
+      "last": "Aderholt",
+      "chamber": "house",
+      "district": 4,
+      "party": "Republican",
+      "partyLetter": "R",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://aderholt.house.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/A000055.jpg",
+      "contact": {
+        "phone": "202-225-4876",
+        "address": "272 Cannon House Office Building Washington DC 20515-0104",
+        "contactForm": null
+      },
+      "stats": {
+        "total": 1958,
+        "cast": 1909,
+        "missed": 49,
+        "missedPct": 2.5,
+        "partyVotes": 1325,
+        "withParty": 1252,
+        "partyLinePct": 94.5,
+        "firstVote": "2023-01-03",
+        "lastVote": "2026-12-11",
+        "topics": {
+          "Economics and Public Finance": 335,
+          "Congress": 334,
+          "Armed Forces and National Security": 183,
+          "Energy": 144,
+          "International Affairs": 144,
+          "Government Operations and Politics": 96,
+          "Crime and Law Enforcement": 70,
+          "Finance and Financial Sector": 59,
+          "Environmental Protection": 54,
+          "Education": 47,
+          "Public Lands and Natural Resources": 45,
+          "Immigration": 42,
+          "Transportation and Public Works": 40,
+          "Commerce": 39,
+          "Procedural": 38,
+          "Emergency Management": 35,
+          "Health": 32,
+          "Science, Technology, Communications": 26,
+          "Taxation": 23,
+          "Labor and Employment": 22,
+          "Agriculture and Food": 17,
+          "Law": 14,
+          "Foreign Trade and International Finance": 11,
+          "Native Americans": 11,
+          "Civil Rights and Liberties, Minority Issues": 10,
+          "Animals": 8,
+          "Families": 8,
+          "Arts, Culture, Religion": 7,
+          "Water Resources Development": 5,
+          "Social Welfare": 4,
+          "Housing and Community Development": 3,
+          "Other": 3
+        }
+      },
+      "agree": [
+        {
+          "id": "R000575",
+          "pct": 96.2,
+          "n": 1832
+        },
+        {
+          "id": "S001220",
+          "pct": 95.9,
+          "n": 1856
+        },
+        {
+          "id": "P000609",
+          "pct": 92.6,
+          "n": 1853
+        },
+        {
+          "id": "M001212",
+          "pct": 87.5,
+          "n": 1862
+        },
+        {
+          "id": "F000481",
+          "pct": 34.9,
+          "n": 681
+        },
+        {
+          "id": "S001185",
+          "pct": 34.2,
+          "n": 1797
+        }
+      ],
+      "committees": [
+        {
+          "name": "House Committee on Appropriations",
+          "title": null,
+          "subs": [
+            {
+              "name": "Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",
+              "title": null
+            },
+            {
+              "name": "Defense",
+              "title": null
+            },
+            {
+              "name": "Labor, Health and Human Services, Education, and Related Agencies",
+              "title": "Chair"
+            }
+          ]
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "H6AL04098",
+        "fecUrl": "https://www.fec.gov/data/candidate/H6AL04098/",
+        "raised": 1311687.18,
+        "spent": 1549388.75,
+        "cash": 729194.77,
+        "from": "2025-01-01",
+        "to": "2026-11-23",
+        "sources": [
+          [
+            "Individual donors",
+            642517.8
+          ],
+          [
+            "PACs and other committees",
+            515998.2
+          ],
+          [
+            "Party committees",
+            610.0
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            152561.18
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 22,
+        "law": 2
+      }
+    },
+    {
+      "id": "S001220",
+      "voteId": "S001220",
+      "name": "Dale W. Strong",
+      "last": "Strong",
+      "chamber": "house",
+      "district": 5,
+      "party": "Republican",
+      "partyLetter": "R",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://strong.house.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/S001220.jpg",
+      "contact": {
+        "phone": "202-225-4801",
+        "address": "449 Cannon House Office Building Washington DC 20515-0105",
+        "contactForm": null
+      },
+      "stats": {
+        "total": 1958,
+        "cast": 1927,
+        "missed": 31,
+        "missedPct": 1.6,
+        "partyVotes": 1331,
+        "withParty": 1297,
+        "partyLinePct": 97.4,
+        "firstVote": "2023-01-03",
+        "lastVote": "2026-12-11",
+        "topics": {
+          "Economics and Public Finance": 336,
+          "Congress": 333,
+          "Armed Forces and National Security": 185,
+          "International Affairs": 146,
+          "Energy": 145,
+          "Government Operations and Politics": 97,
+          "Crime and Law Enforcement": 73,
+          "Finance and Financial Sector": 62,
+          "Environmental Protection": 54,
+          "Education": 48,
+          "Public Lands and Natural Resources": 47,
+          "Immigration": 43,
+          "Transportation and Public Works": 41,
+          "Procedural": 38,
+          "Commerce": 37,
+          "Health": 35,
+          "Emergency Management": 35,
+          "Science, Technology, Communications": 28,
+          "Labor and Employment": 22,
+          "Taxation": 20,
+          "Agriculture and Food": 17,
+          "Law": 14,
+          "Foreign Trade and International Finance": 11,
+          "Native Americans": 11,
+          "Civil Rights and Liberties, Minority Issues": 10,
+          "Animals": 8,
+          "Families": 8,
+          "Arts, Culture, Religion": 7,
+          "Water Resources Development": 5,
+          "Social Welfare": 5,
+          "Housing and Community Development": 3,
+          "Other": 3
+        }
+      },
+      "agree": [
+        {
+          "id": "A000055",
+          "pct": 95.9,
+          "n": 1856
+        },
+        {
+          "id": "R000575",
+          "pct": 95.1,
+          "n": 1845
+        },
+        {
+          "id": "P000609",
+          "pct": 94.8,
+          "n": 1870
+        },
+        {
+          "id": "M001212",
+          "pct": 90.1,
+          "n": 1873
+        },
+        {
+          "id": "F000481",
+          "pct": 35.0,
+          "n": 685
+        },
+        {
+          "id": "S001185",
+          "pct": 31.7,
+          "n": 1811
+        }
+      ],
+      "committees": [
+        {
+          "name": "House Committee on Appropriations",
+          "title": null,
+          "subs": [
+            {
+              "name": "Commerce, Justice, Science, and Related Agencies",
+              "title": "Vice Chair"
+            },
+            {
+              "name": "Transportation, Housing and Urban Development, and Related Agencies",
+              "title": null
+            },
+            {
+              "name": "Legislative Branch",
+              "title": null
+            }
+          ]
+        },
+        {
+          "name": "House Committee on Homeland Security",
+          "title": null,
+          "subs": [
+            {
+              "name": "Oversight, Investigations, and Accountability",
+              "title": null
+            },
+            {
+              "name": "Emergency Management and Technology",
+              "title": "Chairman"
+            }
+          ]
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "H2AL05102",
+        "fecUrl": "https://www.fec.gov/data/candidate/H2AL05102/",
+        "raised": 1866375.27,
+        "spent": 2011016.72,
+        "cash": 484335.97,
+        "from": "2025-01-01",
+        "to": "2026-11-23",
+        "sources": [
+          [
+            "Individual donors",
+            914330.82
+          ],
+          [
+            "PACs and other committees",
+            790170.0
+          ],
+          [
+            "Party committees",
+            0.0
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            161874.45
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 30,
+        "law": 1
+      }
+    },
+    {
+      "id": "P000609",
+      "voteId": "P000609",
+      "name": "Gary J. Palmer",
+      "last": "Palmer",
+      "chamber": "house",
+      "district": 6,
+      "party": "Republican",
+      "partyLetter": "R",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://palmer.house.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/P000609.jpg",
+      "contact": {
+        "phone": "202-225-4921",
+        "address": "170 Cannon House Office Building Washington DC 20515-0106",
+        "contactForm": null
+      },
+      "stats": {
+        "total": 1958,
+        "cast": 1926,
+        "missed": 32,
+        "missedPct": 1.6,
+        "partyVotes": 1324,
+        "withParty": 1311,
+        "partyLinePct": 99.0,
+        "firstVote": "2023-01-03",
+        "lastVote": "2026-12-11",
+        "topics": {
+          "Economics and Public Finance": 338,
+          "Congress": 336,
+          "Armed Forces and National Security": 180,
+          "Energy": 147,
+          "International Affairs": 145,
+          "Government Operations and Politics": 97,
+          "Crime and Law Enforcement": 73,
+          "Finance and Financial Sector": 62,
+          "Environmental Protection": 54,
+          "Public Lands and Natural Resources": 48,
+          "Commerce": 43,
+          "Immigration": 43,
+          "Transportation and Public Works": 40,
+          "Education": 40,
+          "Procedural": 37,
+          "Emergency Management": 35,
+          "Health": 34,
+          "Science, Technology, Communications": 28,
+          "Taxation": 24,
+          "Labor and Employment": 22,
+          "Agriculture and Food": 16,
+          "Law": 14,
+          "Foreign Trade and International Finance": 11,
+          "Native Americans": 11,
+          "Civil Rights and Liberties, Minority Issues": 10,
+          "Animals": 8,
+          "Families": 8,
+          "Arts, Culture, Religion": 6,
+          "Water Resources Development": 5,
+          "Social Welfare": 5,
+          "Housing and Community Development": 3,
+          "Other": 3
+        }
+      },
+      "agree": [
+        {
+          "id": "S001220",
+          "pct": 94.8,
+          "n": 1870
+        },
+        {
+          "id": "M001212",
+          "pct": 93.3,
+          "n": 1874
+        },
+        {
+          "id": "A000055",
+          "pct": 92.6,
+          "n": 1853
+        },
+        {
+          "id": "R000575",
+          "pct": 92.0,
+          "n": 1845
+        },
+        {
+          "id": "F000481",
+          "pct": 33.1,
+          "n": 691
+        },
+        {
+          "id": "S001185",
+          "pct": 28.4,
+          "n": 1807
+        }
+      ],
+      "committees": [
+        {
+          "name": "House Committee on Energy and Commerce",
+          "title": null,
+          "subs": [
+            {
+              "name": "Oversight and Investigations",
+              "title": null
+            },
+            {
+              "name": "Energy",
+              "title": null
+            },
+            {
+              "name": "Environment",
+              "title": "Chair"
+            }
+          ]
+        },
+        {
+          "name": "House Committee on Oversight and Government Reform",
+          "title": null,
+          "subs": [
+            {
+              "name": "Economic Growth, Energy Policy, and Regulatory Affairs",
+              "title": null
+            },
+            {
+              "name": "Government Operations",
+              "title": null
+            }
+          ]
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "H4AL06098",
+        "fecUrl": "https://www.fec.gov/data/candidate/H4AL06098/",
+        "raised": 1204666.77,
+        "spent": 1284345.14,
+        "cash": 73560.95,
+        "from": "2025-01-01",
+        "to": "2026-11-23",
+        "sources": [
+          [
+            "Individual donors",
+            601982.4
+          ],
+          [
+            "PACs and other committees",
+            563250.0
+          ],
+          [
+            "Party committees",
+            0.0
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            39434.37
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 67,
+        "law": 1
+      }
+    },
+    {
+      "id": "S001185",
+      "voteId": "S001185",
+      "name": "Terri A. Sewell",
+      "last": "Sewell",
+      "chamber": "house",
+      "district": 7,
+      "party": "Democrat",
+      "partyLetter": "D",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "website": "https://sewell.house.gov",
+      "photo": "https://unitedstates.github.io/images/congress/225x275/S001185.jpg",
+      "contact": {
+        "phone": "202-225-2665",
+        "address": "1035 Longworth House Office Building Washington DC 20515-0107",
+        "contactForm": null
+      },
+      "stats": {
+        "total": 1958,
+        "cast": 1866,
+        "missed": 92,
+        "missedPct": 4.7,
+        "partyVotes": 1283,
+        "withParty": 1249,
+        "partyLinePct": 97.3,
+        "firstVote": "2023-01-03",
+        "lastVote": "2026-12-11",
+        "topics": {
+          "Congress": 328,
+          "Economics and Public Finance": 304,
+          "Armed Forces and National Security": 180,
+          "Energy": 146,
+          "International Affairs": 137,
+          "Government Operations and Politics": 94,
+          "Crime and Law Enforcement": 69,
+          "Finance and Financial Sector": 63,
+          "Environmental Protection": 52,
+          "Public Lands and Natural Resources": 48,
+          "Education": 47,
+          "Immigration": 43,
+          "Commerce": 42,
+          "Transportation and Public Works": 40,
+          "Procedural": 38,
+          "Health": 33,
+          "Emergency Management": 32,
+          "Science, Technology, Communications": 26,
+          "Taxation": 24,
+          "Labor and Employment": 21,
+          "Agriculture and Food": 17,
+          "Law": 13,
+          "Native Americans": 11,
+          "Civil Rights and Liberties, Minority Issues": 10,
+          "Foreign Trade and International Finance": 10,
+          "Animals": 8,
+          "Families": 8,
+          "Arts, Culture, Religion": 7,
+          "Water Resources Development": 5,
+          "Social Welfare": 4,
+          "Housing and Community Development": 3,
+          "Other": 3
+        }
+      },
+      "agree": [
+        {
+          "id": "F000481",
+          "pct": 97.5,
+          "n": 688
+        },
+        {
+          "id": "R000575",
+          "pct": 35.1,
+          "n": 1789
+        },
+        {
+          "id": "A000055",
+          "pct": 34.2,
+          "n": 1797
+        },
+        {
+          "id": "S001220",
+          "pct": 31.7,
+          "n": 1811
+        },
+        {
+          "id": "P000609",
+          "pct": 28.4,
+          "n": 1807
+        },
+        {
+          "id": "M001212",
+          "pct": 23.0,
+          "n": 1811
+        }
+      ],
+      "committees": [
+        {
+          "name": "House Committee on House Administration",
+          "title": null,
+          "subs": [
+            {
+              "name": "Elections",
+              "title": "Ranking Member"
+            }
+          ]
+        },
+        {
+          "name": "House Committee on Ways and Means",
+          "title": null,
+          "subs": [
+            {
+              "name": "Social Security",
+              "title": null
+            },
+            {
+              "name": "Trade",
+              "title": null
+            },
+            {
+              "name": "Oversight",
+              "title": "Ranking Member"
+            }
+          ]
+        },
+        {
+          "name": "Joint Committee on Printing",
+          "title": null,
+          "subs": []
+        }
+      ],
+      "money": {
+        "cycle": null,
+        "candidateId": "H0AL07086",
+        "fecUrl": "https://www.fec.gov/data/candidate/H0AL07086/",
+        "raised": 2496300.98,
+        "spent": 2816749.45,
+        "cash": 3150112.43,
+        "from": "2025-01-01",
+        "to": "2026-11-23",
+        "sources": [
+          [
+            "Individual donors",
+            494850.96
+          ],
+          [
+            "PACs and other committees",
+            1999250.0
+          ],
+          [
+            "Party committees",
+            0.0
+          ],
+          [
+            "Candidate's own money",
+            0.0
+          ],
+          [
+            "Other (transfers, loans, refunds, etc.)",
+            2200.02
+          ]
+        ]
+      },
+      "billCounts": {
+        "sponsored": 32,
+        "law": 1
+      }
+    }
+  ]
+}

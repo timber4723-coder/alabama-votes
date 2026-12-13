@@ -1,0 +1,201 @@
+[
+  {
+    "id": "B001319",
+    "voteId": "S416",
+    "name": "Katie Boyd Britt",
+    "last": "Britt",
+    "chamber": "senate",
+    "district": null,
+    "party": "Republican",
+    "partyLetter": "R",
+    "termStart": "2023-01-03",
+    "termEnd": "2029-01-03",
+    "website": "https://www.britt.senate.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/B001319.jpg",
+    "contact": {
+      "phone": "202-224-5744",
+      "address": "416 Russell Senate Office Building Washington DC 20510",
+      "contactForm": "https://www.britt.senate.gov/contact/"
+    },
+    "fec": [
+      "S2AL00145"
+    ]
+  },
+  {
+    "id": "T000278",
+    "voteId": "S412",
+    "name": "Tommy Tuberville",
+    "last": "Tuberville",
+    "chamber": "senate",
+    "district": null,
+    "party": "Republican",
+    "partyLetter": "R",
+    "termStart": "2021-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://www.tuberville.senate.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/T000278.jpg",
+    "contact": {
+      "phone": "202-224-4124",
+      "address": "455 Russell Senate Office Building Washington DC 20510",
+      "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
+    },
+    "fec": [
+      "S0AL00230"
+    ]
+  },
+  {
+    "id": "M001212",
+    "voteId": "M001212",
+    "name": "Barry Moore",
+    "last": "Moore",
+    "chamber": "house",
+    "district": 1,
+    "party": "Republican",
+    "partyLetter": "R",
+    "termStart": "2025-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://barrymoore.house.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/M001212.jpg",
+    "contact": {
+      "phone": "202-225-2901",
+      "address": "1511 Longworth House Office Building Washington DC 20515-0101",
+      "contactForm": null
+    },
+    "fec": [
+      "H8AL02171",
+      "S6AL00476"
+    ]
+  },
+  {
+    "id": "F000481",
+    "voteId": "F000481",
+    "name": "Shomari Figures",
+    "last": "Figures",
+    "chamber": "house",
+    "district": 2,
+    "party": "Democrat",
+    "partyLetter": "D",
+    "termStart": "2025-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://figures.house.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/F000481.jpg",
+    "contact": {
+      "phone": "202-225-4931",
+      "address": "225 Cannon House Office Building Washington DC 20515-0102",
+      "contactForm": null
+    },
+    "fec": [
+      "H4AL02170"
+    ]
+  },
+  {
+    "id": "R000575",
+    "voteId": "R000575",
+    "name": "Mike Rogers",
+    "last": "Rogers",
+    "chamber": "house",
+    "district": 3,
+    "party": "Republican",
+    "partyLetter": "R",
+    "termStart": "2025-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://mikerogers.house.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/R000575.jpg",
+    "contact": {
+      "phone": "202-225-3261",
+      "address": "2469 Rayburn House Office Building Washington DC 20515-0103",
+      "contactForm": null
+    },
+    "fec": [
+      "H2AL03032"
+    ]
+  },
+  {
+    "id": "A000055",
+    "voteId": "A000055",
+    "name": "Robert B. Aderholt",
+    "last": "Aderholt",
+    "chamber": "house",
+    "district": 4,
+    "party": "Republican",
+    "partyLetter": "R",
+    "termStart": "2025-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://aderholt.house.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/A000055.jpg",
+    "contact": {
+      "phone": "202-225-4876",
+      "address": "272 Cannon House Office Building Washington DC 20515-0104",
+      "contactForm": null
+    },
+    "fec": [
+      "H6AL04098"
+    ]
+  },
+  {
+    "id": "S001220",
+    "voteId": "S001220",
+    "name": "Dale W. Strong",
+    "last": "Strong",
+    "chamber": "house",
+    "district": 5,
+    "party": "Republican",
+    "partyLetter": "R",
+    "termStart": "2025-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://strong.house.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/S001220.jpg",
+    "contact": {
+      "phone": "202-225-4801",
+      "address": "449 Cannon House Office Building Washington DC 20515-0105",
+      "contactForm": null
+    },
+    "fec": [
+      "H2AL05102"
+    ]
+  },
+  {
+    "id": "P000609",
+    "voteId": "P000609",
+    "name": "Gary J. Palmer",
+    "last": "Palmer",
+    "chamber": "house",
+    "district": 6,
+    "party": "Republican",
+    "partyLetter": "R",
+    "termStart": "2025-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://palmer.house.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/P000609.jpg",
+    "contact": {
+      "phone": "202-225-4921",
+      "address": "170 Cannon House Office Building Washington DC 20515-0106",
+      "contactForm": null
+    },
+    "fec": [
+      "H4AL06098"
+    ]
+  },
+  {
+    "id": "S001185",
+    "voteId": "S001185",
+    "name": "Terri A. Sewell",
+    "last": "Sewell",
+    "chamber": "house",
+    "district": 7,
+    "party": "Democrat",
+    "partyLetter": "D",
+    "termStart": "2025-01-03",
+    "termEnd": "2027-01-03",
+    "website": "https://sewell.house.gov",
+    "photo": "https://unitedstates.github.io/images/congress/225x275/S001185.jpg",
+    "contact": {
+      "phone": "202-225-2665",
+      "address": "1035 Longworth House Office Building Washington DC 20515-0107",
+      "contactForm": null
+    },
+    "fec": [
+      "H0AL07086"
+    ]
+  }
+]

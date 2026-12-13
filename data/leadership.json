@@ -1,0 +1,895 @@
+{
+  "asOf": "2026-12-13",
+  "counts": {
+    "house": {
+      "R": 218,
+      "D": 214,
+      "I": 1
+    },
+    "senate": {
+      "D": 45,
+      "I": 2,
+      "R": 53
+    }
+  },
+  "leaders": {
+    "house": {
+      "majorityLeader": {
+        "id": "S001176",
+        "name": "Steve Scalise",
+        "party": "R",
+        "state": "LA",
+        "al": false,
+        "title": "House Majority Leader"
+      },
+      "minorityLeader": {
+        "id": "J000294",
+        "name": "Hakeem S. Jeffries",
+        "party": "D",
+        "state": "NY",
+        "al": false,
+        "title": "House Minority Leader"
+      },
+      "minorityWhip": {
+        "id": "C001101",
+        "name": "Katherine M. Clark",
+        "party": "D",
+        "state": "MA",
+        "al": false,
+        "title": "House Minority Whip"
+      },
+      "majorityWhip": {
+        "id": "E000294",
+        "name": "Tom Emmer",
+        "party": "R",
+        "state": "MN",
+        "al": false,
+        "title": "House Majority Whip"
+      },
+      "speaker": {
+        "id": "J000299",
+        "name": "Mike Johnson",
+        "party": "R",
+        "state": "LA",
+        "al": false,
+        "title": "Speaker of the House"
+      }
+    },
+    "senate": {
+      "majorityWhip": {
+        "id": "B001261",
+        "name": "John Barrasso",
+        "party": "R",
+        "state": "WY",
+        "al": false,
+        "title": "Senate Majority Whip"
+      },
+      "minorityWhip": {
+        "id": "D000563",
+        "name": "Richard J. Durbin",
+        "party": "D",
+        "state": "IL",
+        "al": false,
+        "title": "Senate Minority Whip"
+      },
+      "proTempore": {
+        "id": "G000386",
+        "name": "Chuck Grassley",
+        "party": "R",
+        "state": "IA",
+        "al": false,
+        "title": "President Pro Tempore of the Senate"
+      },
+      "minorityLeader": {
+        "id": "S000148",
+        "name": "Charles E. Schumer",
+        "party": "D",
+        "state": "NY",
+        "al": false,
+        "title": "Senate Minority Leader"
+      },
+      "majorityLeader": {
+        "id": "T000250",
+        "name": "John Thune",
+        "party": "R",
+        "state": "SD",
+        "al": false,
+        "title": "Senate Majority Leader"
+      },
+      "vicePresident": {
+        "name": "James David Vance",
+        "party": "R",
+        "state": null,
+        "id": null,
+        "al": false,
+        "title": "Vice President"
+      }
+    }
+  },
+  "committees": {
+    "house": [
+      {
+        "name": "House Committee on Agriculture",
+        "chair": {
+          "id": "T000467",
+          "name": "Glenn Thompson",
+          "party": "R",
+          "state": "PA",
+          "al": false
+        },
+        "ranking": {
+          "id": "C001119",
+          "name": "Angie Craig",
+          "party": "D",
+          "state": "MN",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Appropriations",
+        "chair": {
+          "id": "C001053",
+          "name": "Tom Cole",
+          "party": "R",
+          "state": "OK",
+          "al": false
+        },
+        "ranking": {
+          "id": "D000216",
+          "name": "Rosa L. DeLauro",
+          "party": "D",
+          "state": "CT",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Armed Services",
+        "chair": {
+          "id": "R000575",
+          "name": "Mike Rogers",
+          "party": "R",
+          "state": "AL",
+          "al": true
+        },
+        "ranking": {
+          "id": "S000510",
+          "name": "Adam Smith",
+          "party": "D",
+          "state": "WA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Education and Workforce",
+        "chair": {
+          "id": "W000798",
+          "name": "Tim Walberg",
+          "party": "R",
+          "state": "MI",
+          "al": false
+        },
+        "ranking": {
+          "id": "S000185",
+          "name": "Robert C. \"Bobby\" Scott",
+          "party": "D",
+          "state": "VA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Energy and Commerce",
+        "chair": {
+          "id": "G000558",
+          "name": "Brett Guthrie",
+          "party": "R",
+          "state": "KY",
+          "al": false
+        },
+        "ranking": {
+          "id": "P000034",
+          "name": "Frank Pallone, Jr.",
+          "party": "D",
+          "state": "NJ",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Ethics",
+        "chair": {
+          "id": "G000591",
+          "name": "Michael Guest",
+          "party": "R",
+          "state": "MS",
+          "al": false
+        },
+        "ranking": {
+          "id": "D000623",
+          "name": "Mark DeSaulnier",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Financial Services",
+        "chair": {
+          "id": "H001072",
+          "name": "J. French Hill",
+          "party": "R",
+          "state": "AR",
+          "al": false
+        },
+        "ranking": {
+          "id": "W000187",
+          "name": "Maxine Waters",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Foreign Affairs",
+        "chair": {
+          "id": "M001199",
+          "name": "Brian J. Mast",
+          "party": "R",
+          "state": "FL",
+          "al": false
+        },
+        "ranking": {
+          "id": "M001137",
+          "name": "Gregory W. Meeks",
+          "party": "D",
+          "state": "NY",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Homeland Security",
+        "chair": {
+          "id": "G000597",
+          "name": "Andrew R. Garbarino",
+          "party": "R",
+          "state": "NY",
+          "al": false
+        },
+        "ranking": {
+          "id": "T000193",
+          "name": "Bennie G. Thompson",
+          "party": "D",
+          "state": "MS",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on House Administration",
+        "chair": {
+          "id": "S001213",
+          "name": "Bryan Steil",
+          "party": "R",
+          "state": "WI",
+          "al": false
+        },
+        "ranking": {
+          "id": "M001206",
+          "name": "Joseph D. Morelle",
+          "party": "D",
+          "state": "NY",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Natural Resources",
+        "chair": {
+          "id": "W000821",
+          "name": "Bruce Westerman",
+          "party": "R",
+          "state": "AR",
+          "al": false
+        },
+        "ranking": {
+          "id": "H001068",
+          "name": "Jared Huffman",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Oversight and Government Reform",
+        "chair": {
+          "id": "C001108",
+          "name": "James Comer",
+          "party": "R",
+          "state": "KY",
+          "al": false
+        },
+        "ranking": {
+          "id": "G000598",
+          "name": "Robert Garcia",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Rules",
+        "chair": {
+          "id": "F000450",
+          "name": "Virginia Foxx",
+          "party": "R",
+          "state": "NC",
+          "al": false
+        },
+        "ranking": {
+          "id": "M000312",
+          "name": "James P. McGovern",
+          "party": "D",
+          "state": "MA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Science, Space, and Technology",
+        "chair": {
+          "id": "B001291",
+          "name": "Brian Babin",
+          "party": "R",
+          "state": "TX",
+          "al": false
+        },
+        "ranking": {
+          "id": "L000397",
+          "name": "Zoe Lofgren",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Small Business",
+        "chair": {
+          "id": "W000816",
+          "name": "Roger Williams",
+          "party": "R",
+          "state": "TX",
+          "al": false
+        },
+        "ranking": {
+          "id": "V000081",
+          "name": "Nydia M. Velázquez",
+          "party": "D",
+          "state": "NY",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Transportation and Infrastructure",
+        "chair": {
+          "id": "G000546",
+          "name": "Sam Graves",
+          "party": "R",
+          "state": "MO",
+          "al": false
+        },
+        "ranking": {
+          "id": "L000560",
+          "name": "Rick Larsen",
+          "party": "D",
+          "state": "WA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Veterans' Affairs",
+        "chair": {
+          "id": "B001295",
+          "name": "Mike Bost",
+          "party": "R",
+          "state": "IL",
+          "al": false
+        },
+        "ranking": {
+          "id": "T000472",
+          "name": "Mark Takano",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on Ways and Means",
+        "chair": {
+          "id": "S001195",
+          "name": "Jason Smith",
+          "party": "R",
+          "state": "MO",
+          "al": false
+        },
+        "ranking": {
+          "id": "N000015",
+          "name": "Richard E. Neal",
+          "party": "D",
+          "state": "MA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on the Budget",
+        "chair": {
+          "id": "A000375",
+          "name": "Jodey C. Arrington",
+          "party": "R",
+          "state": "TX",
+          "al": false
+        },
+        "ranking": {
+          "id": "B001296",
+          "name": "Brendan F. Boyle",
+          "party": "D",
+          "state": "PA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Committee on the Judiciary",
+        "chair": {
+          "id": "J000289",
+          "name": "Jim Jordan",
+          "party": "R",
+          "state": "OH",
+          "al": false
+        },
+        "ranking": {
+          "id": "R000606",
+          "name": "Jamie Raskin",
+          "party": "D",
+          "state": "MD",
+          "al": false
+        }
+      },
+      {
+        "name": "House Permanent Select Committee on Intelligence",
+        "chair": {
+          "id": "C001087",
+          "name": "Eric A. \"Rick\" Crawford",
+          "party": "R",
+          "state": "AR",
+          "al": false
+        },
+        "ranking": {
+          "id": "H001047",
+          "name": "James A. Himes",
+          "party": "D",
+          "state": "CT",
+          "al": false
+        }
+      },
+      {
+        "name": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+        "chair": {
+          "id": "M001194",
+          "name": "John R. Moolenaar",
+          "party": "R",
+          "state": "MI",
+          "al": false
+        },
+        "ranking": {
+          "id": "K000389",
+          "name": "Ro Khanna",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021",
+        "chair": {
+          "id": "L000583",
+          "name": "Barry Loudermilk",
+          "party": "R",
+          "state": "GA",
+          "al": false
+        },
+        "ranking": null
+      }
+    ],
+    "senate": [
+      {
+        "name": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "chair": {
+          "id": "B001236",
+          "name": "John Boozman",
+          "party": "R",
+          "state": "AR",
+          "al": false
+        },
+        "ranking": {
+          "id": "K000367",
+          "name": "Amy Klobuchar",
+          "party": "D",
+          "state": "MN",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Appropriations",
+        "chair": {
+          "id": "C001035",
+          "name": "Susan M. Collins",
+          "party": "R",
+          "state": "ME",
+          "al": false
+        },
+        "ranking": {
+          "id": "M001111",
+          "name": "Patty Murray",
+          "party": "D",
+          "state": "WA",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Armed Services",
+        "chair": {
+          "id": "W000437",
+          "name": "Roger F. Wicker",
+          "party": "R",
+          "state": "MS",
+          "al": false
+        },
+        "ranking": {
+          "id": "R000122",
+          "name": "Jack Reed",
+          "party": "D",
+          "state": "RI",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "chair": {
+          "id": "S001184",
+          "name": "Tim Scott",
+          "party": "R",
+          "state": "SC",
+          "al": false
+        },
+        "ranking": {
+          "id": "W000817",
+          "name": "Elizabeth Warren",
+          "party": "D",
+          "state": "MA",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Commerce, Science, and Transportation",
+        "chair": {
+          "id": "C001098",
+          "name": "Ted Cruz",
+          "party": "R",
+          "state": "TX",
+          "al": false
+        },
+        "ranking": {
+          "id": "C000127",
+          "name": "Maria Cantwell",
+          "party": "D",
+          "state": "WA",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Energy and Natural Resources",
+        "chair": {
+          "id": "L000577",
+          "name": "Mike Lee",
+          "party": "R",
+          "state": "UT",
+          "al": false
+        },
+        "ranking": {
+          "id": "H001046",
+          "name": "Martin Heinrich",
+          "party": "D",
+          "state": "NM",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Environment and Public Works",
+        "chair": {
+          "id": "C001047",
+          "name": "Shelley Moore Capito",
+          "party": "R",
+          "state": "WV",
+          "al": false
+        },
+        "ranking": {
+          "id": "W000802",
+          "name": "Sheldon Whitehouse",
+          "party": "D",
+          "state": "RI",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Finance",
+        "chair": {
+          "id": "C000880",
+          "name": "Mike Crapo",
+          "party": "R",
+          "state": "ID",
+          "al": false
+        },
+        "ranking": {
+          "id": "W000779",
+          "name": "Ron Wyden",
+          "party": "D",
+          "state": "OR",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Foreign Relations",
+        "chair": {
+          "id": "R000584",
+          "name": "James E. Risch",
+          "party": "R",
+          "state": "ID",
+          "al": false
+        },
+        "ranking": {
+          "id": "S001181",
+          "name": "Jeanne Shaheen",
+          "party": "D",
+          "state": "NH",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Health, Education, Labor, and Pensions",
+        "chair": {
+          "id": "C001075",
+          "name": "Bill Cassidy",
+          "party": "R",
+          "state": "LA",
+          "al": false
+        },
+        "ranking": {
+          "id": "S000033",
+          "name": "Bernard Sanders",
+          "party": "I",
+          "state": "VT",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Homeland Security and Governmental Affairs",
+        "chair": {
+          "id": "P000603",
+          "name": "Rand Paul",
+          "party": "R",
+          "state": "KY",
+          "al": false
+        },
+        "ranking": {
+          "id": "P000595",
+          "name": "Gary C. Peters",
+          "party": "D",
+          "state": "MI",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Indian Affairs",
+        "chair": {
+          "id": "M001153",
+          "name": "Lisa Murkowski",
+          "party": "R",
+          "state": "AK",
+          "al": false
+        },
+        "ranking": null
+      },
+      {
+        "name": "Senate Committee on Rules and Administration",
+        "chair": {
+          "id": "M000355",
+          "name": "Mitch McConnell",
+          "party": "R",
+          "state": "KY",
+          "al": false
+        },
+        "ranking": {
+          "id": "P000145",
+          "name": "Alex Padilla",
+          "party": "D",
+          "state": "CA",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Small Business and Entrepreneurship",
+        "chair": {
+          "id": "E000295",
+          "name": "Joni Ernst",
+          "party": "R",
+          "state": "IA",
+          "al": false
+        },
+        "ranking": {
+          "id": "M000133",
+          "name": "Edward J. Markey",
+          "party": "D",
+          "state": "MA",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on Veterans' Affairs",
+        "chair": {
+          "id": "M000934",
+          "name": "Jerry Moran",
+          "party": "R",
+          "state": "KS",
+          "al": false
+        },
+        "ranking": {
+          "id": "B001277",
+          "name": "Richard Blumenthal",
+          "party": "D",
+          "state": "CT",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on the Budget",
+        "chair": {
+          "id": "J000293",
+          "name": "Ron Johnson",
+          "party": "R",
+          "state": "WI",
+          "al": false
+        },
+        "ranking": {
+          "id": "M001176",
+          "name": "Jeff Merkley",
+          "party": "D",
+          "state": "OR",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Committee on the Judiciary",
+        "chair": {
+          "id": "G000386",
+          "name": "Chuck Grassley",
+          "party": "R",
+          "state": "IA",
+          "al": false
+        },
+        "ranking": {
+          "id": "D000563",
+          "name": "Richard J. Durbin",
+          "party": "D",
+          "state": "IL",
+          "al": false
+        }
+      },
+      {
+        "name": "Senate Select Committee on Ethics",
+        "chair": {
+          "id": "L000575",
+          "name": "James Lankford",
+          "party": "R",
+          "state": "OK",
+          "al": false
+        },
+        "ranking": null
+      },
+      {
+        "name": "Senate Select Committee on Intelligence",
+        "chair": {
+          "id": "C001095",
+          "name": "Tom Cotton",
+          "party": "R",
+          "state": "AR",
+          "al": false
+        },
+        "ranking": null
+      },
+      {
+        "name": "Senate Special Committee on Aging",
+        "chair": {
+          "id": "S001217",
+          "name": "Rick Scott",
+          "party": "R",
+          "state": "FL",
+          "al": false
+        },
+        "ranking": {
+          "id": "G000555",
+          "name": "Kirsten E. Gillibrand",
+          "party": "D",
+          "state": "NY",
+          "al": false
+        }
+      },
+      {
+        "name": "United States Senate Caucus on International Narcotics Control",
+        "chair": {
+          "id": "C001056",
+          "name": "John Cornyn",
+          "party": "R",
+          "state": "TX",
+          "al": false
+        },
+        "ranking": null
+      }
+    ],
+    "joint": [
+      {
+        "name": "Commission on Security and Cooperation in Europe",
+        "chair": null,
+        "ranking": null
+      },
+      {
+        "name": "Joint Committee of Congress on the Library",
+        "chair": {
+          "id": "S001213",
+          "name": "Bryan Steil",
+          "party": "R",
+          "state": "WI",
+          "al": false
+        },
+        "ranking": null
+      },
+      {
+        "name": "Joint Committee on Printing",
+        "chair": {
+          "id": "M000355",
+          "name": "Mitch McConnell",
+          "party": "R",
+          "state": "KY",
+          "al": false
+        },
+        "ranking": null
+      },
+      {
+        "name": "Joint Committee on Taxation",
+        "chair": {
+          "id": "C000880",
+          "name": "Mike Crapo",
+          "party": "R",
+          "state": "ID",
+          "al": false
+        },
+        "ranking": null
+      },
+      {
+        "name": "Joint Economic Committee",
+        "chair": {
+          "id": "S001183",
+          "name": "David Schweikert",
+          "party": "R",
+          "state": "AZ",
+          "al": false
+        },
+        "ranking": {
+          "id": "H001076",
+          "name": "Margaret Wood Hassan",
+          "party": "D",
+          "state": "NH",
+          "al": false
+        }
+      }
+    ]
+  },
+  "sources": {
+    "data": "https://github.com/unitedstates/congress-legislators",
+    "house": "https://clerk.house.gov/Members/ViewLeadership",
+    "senate": "https://www.senate.gov/senators/leadership.htm"
+  }
+}
