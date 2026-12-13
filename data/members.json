@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:02+00:00",
+  "updated": "2026-12-13T20:46+00:00",
   "since": 2023,
   "houseVotes": 1958,
   "senateVotes": 1656,
@@ -157,26 +157,26 @@
         }
       ],
       "money": {
-        "cycle": 2022,
+        "cycle": 2026,
         "candidateId": "S2AL00145",
         "fecUrl": "https://www.fec.gov/data/candidate/S2AL00145/",
-        "raised": 11452928.7,
-        "spent": 9744197.22,
-        "cash": 1708731.48,
-        "from": "2021-03-17",
-        "to": "2022-12-31",
+        "raised": 2978134.8,
+        "spent": 1952994.97,
+        "cash": 5134688.53,
+        "from": "2025-01-01",
+        "to": "2026-09-30",
         "sources": [
           [
             "Individual donors",
-            9080849.3
+            2447125.43
           ],
           [
             "PACs and other committees",
-            1605560.0
+            490500.0
           ],
           [
             "Party committees",
-            51200.0
+            0.0
           ],
           [
             "Candidate's own money",
@@ -184,7 +184,7 @@
           ],
           [
             "Other (transfers, loans, refunds, etc.)",
-            715319.4
+            40509.37
           ]
         ]
       },
@@ -326,26 +326,26 @@
         }
       ],
       "money": {
-        "cycle": 2020,
+        "cycle": 2026,
         "candidateId": "S0AL00230",
         "fecUrl": "https://www.fec.gov/data/candidate/S0AL00230/",
-        "raised": 9605815.13,
-        "spent": 9432335.29,
-        "cash": 173479.84,
-        "from": "2019-01-01",
-        "to": "2020-12-31",
+        "raised": 726222.5,
+        "spent": 1209139.22,
+        "cash": 49413.75,
+        "from": "2025-01-01",
+        "to": "2026-09-30",
         "sources": [
           [
             "Individual donors",
-            7699666.71
+            366857.58
           ],
           [
             "PACs and other committees",
-            777079.11
+            127500.0
           ],
           [
             "Party committees",
-            47350.0
+            0.0
           ],
           [
             "Candidate's own money",
@@ -353,7 +353,7 @@
           ],
           [
             "Other (transfers, loans, refunds, etc.)",
-            1081719.31
+            231864.92
           ]
         ]
       },
@@ -801,34 +801,34 @@
         }
       ],
       "money": {
-        "cycle": 2002,
+        "cycle": 2026,
         "candidateId": "H2AL03032",
         "fecUrl": "https://www.fec.gov/data/candidate/H2AL03032/",
-        "raised": 1656293.45,
-        "spent": 1638147.83,
-        "cash": 18145.62,
-        "from": "2001-05-01",
-        "to": "2002-12-31",
+        "raised": 2644148.18,
+        "spent": 1970756.92,
+        "cash": 2595725.56,
+        "from": "2025-01-01",
+        "to": "2026-11-23",
         "sources": [
           [
             "Individual donors",
-            634928.37
+            1655100.46
           ],
           [
             "PACs and other committees",
-            767267.61
+            933329.5
           ],
           [
             "Party committees",
-            128649.86
+            14000.0
           ],
           [
             "Candidate's own money",
-            5000.0
+            0.0
           ],
           [
             "Other (transfers, loans, refunds, etc.)",
-            120447.61
+            41718.22
           ]
         ]
       },
