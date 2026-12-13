@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T19:08+00:00",
+  "updated": "2026-12-13T20:02+00:00",
   "since": 2023,
   "houseVotes": 1958,
-  "senateVotes": 1514,
+  "senateVotes": 1656,
   "members": [
     {
       "id": "B001319",
@@ -23,36 +23,37 @@
         "contactForm": "https://www.britt.senate.gov/contact/"
       },
       "stats": {
-        "total": 1514,
-        "cast": 1462,
-        "missed": 52,
-        "missedPct": 3.4,
-        "partyVotes": 1259,
-        "withParty": 1254,
+        "total": 1656,
+        "cast": 1591,
+        "missed": 65,
+        "missedPct": 3.9,
+        "partyVotes": 1367,
+        "withParty": 1361,
         "partyLinePct": 99.6,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-06-05",
+        "lastVote": "2026-12-11",
         "topics": {
-          "Nominations": 835,
-          "Procedural": 243,
-          "Economics and Public Finance": 122,
-          "International Affairs": 43,
-          "Armed Forces and National Security": 23,
+          "Nominations": 897,
+          "Procedural": 255,
+          "Economics and Public Finance": 128,
+          "International Affairs": 57,
+          "Environmental Protection": 33,
+          "Armed Forces and National Security": 24,
           "Transportation and Public Works": 22,
           "Public Lands and Natural Resources": 21,
-          "Environmental Protection": 20,
-          "Finance and Financial Sector": 18,
-          "Congress": 16,
-          "Energy": 15,
-          "Immigration": 13,
-          "Government Operations and Politics": 12,
+          "Finance and Financial Sector": 19,
+          "Congress": 19,
+          "Energy": 16,
+          "Immigration": 15,
+          "Government Operations and Politics": 13,
+          "Health": 8,
           "Taxation": 8,
           "Crime and Law Enforcement": 7,
           "Foreign Trade and International Finance": 7,
-          "Health": 6,
-          "Education": 4,
+          "Housing and Community Development": 7,
+          "Education": 5,
+          "Sports and Recreation": 5,
           "Social Welfare": 4,
-          "Housing and Community Development": 4,
           "Emergency Management": 3,
           "Agriculture and Food": 3,
           "Labor and Employment": 2,
@@ -60,16 +61,17 @@
           "Treaties": 2,
           "Commerce": 2,
           "Science, Technology, Communications": 2,
+          "Other": 2,
           "Civil Rights and Liberties, Minority Issues": 1,
           "Water Resources Development": 1,
-          "Sports and Recreation": 1
+          "Families": 1
         }
       },
       "agree": [
         {
           "id": "T000278",
-          "pct": 95.9,
-          "n": 1367
+          "pct": 95.7,
+          "n": 1482
         }
       ],
       "committees": [
@@ -155,7 +157,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2022,
         "candidateId": "S2AL00145",
         "fecUrl": "https://www.fec.gov/data/candidate/S2AL00145/",
         "raised": 11452928.7,
@@ -210,53 +212,55 @@
         "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
       },
       "stats": {
-        "total": 1514,
-        "cast": 1414,
-        "missed": 100,
-        "missedPct": 6.6,
-        "partyVotes": 1217,
-        "withParty": 1213,
+        "total": 1656,
+        "cast": 1532,
+        "missed": 124,
+        "missedPct": 7.5,
+        "partyVotes": 1315,
+        "withParty": 1311,
         "partyLinePct": 99.7,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-06-05",
+        "lastVote": "2026-12-11",
         "topics": {
-          "Nominations": 795,
-          "Procedural": 243,
-          "Economics and Public Finance": 124,
-          "International Affairs": 39,
-          "Armed Forces and National Security": 23,
-          "Environmental Protection": 22,
+          "Nominations": 851,
+          "Procedural": 253,
+          "Economics and Public Finance": 130,
+          "International Affairs": 53,
+          "Environmental Protection": 33,
+          "Armed Forces and National Security": 24,
           "Transportation and Public Works": 22,
+          "Finance and Financial Sector": 19,
           "Public Lands and Natural Resources": 18,
-          "Finance and Financial Sector": 18,
-          "Energy": 14,
-          "Congress": 13,
-          "Immigration": 12,
-          "Government Operations and Politics": 11,
+          "Congress": 16,
+          "Energy": 15,
+          "Immigration": 14,
+          "Government Operations and Politics": 12,
+          "Health": 9,
           "Taxation": 8,
           "Crime and Law Enforcement": 7,
           "Foreign Trade and International Finance": 7,
-          "Health": 7,
-          "Education": 4,
+          "Housing and Community Development": 6,
+          "Education": 5,
+          "Sports and Recreation": 5,
           "Social Welfare": 4,
           "Labor and Employment": 3,
           "Emergency Management": 3,
           "Agriculture and Food": 3,
-          "Housing and Community Development": 3,
           "Animals": 2,
           "Treaties": 2,
           "Commerce": 2,
           "Science, Technology, Communications": 2,
           "Civil Rights and Liberties, Minority Issues": 1,
           "Water Resources Development": 1,
-          "Sports and Recreation": 1
+          "Families": 1,
+          "Other": 1
         }
       },
       "agree": [
         {
           "id": "B001319",
-          "pct": 95.9,
-          "n": 1367
+          "pct": 95.7,
+          "n": 1482
         }
       ],
       "committees": [
@@ -322,7 +326,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2020,
         "candidateId": "S0AL00230",
         "fecUrl": "https://www.fec.gov/data/candidate/S0AL00230/",
         "raised": 9605815.13,
@@ -492,7 +496,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2024,
         "candidateId": "H8AL02171",
         "fecUrl": "https://www.fec.gov/data/candidate/H8AL02171/",
         "raised": 1130187.3,
@@ -658,7 +662,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2026,
         "candidateId": "H4AL02170",
         "fecUrl": "https://www.fec.gov/data/candidate/H4AL02170/",
         "raised": 3221540.96,
@@ -797,7 +801,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2002,
         "candidateId": "H2AL03032",
         "fecUrl": "https://www.fec.gov/data/candidate/H2AL03032/",
         "raised": 1656293.45,
@@ -949,7 +953,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2026,
         "candidateId": "H6AL04098",
         "fecUrl": "https://www.fec.gov/data/candidate/H6AL04098/",
         "raised": 1311687.18,
@@ -1115,7 +1119,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2026,
         "candidateId": "H2AL05102",
         "fecUrl": "https://www.fec.gov/data/candidate/H2AL05102/",
         "raised": 1866375.27,
@@ -1281,7 +1285,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2026,
         "candidateId": "H4AL06098",
         "fecUrl": "https://www.fec.gov/data/candidate/H4AL06098/",
         "raised": 1204666.77,
@@ -1448,7 +1452,7 @@
         }
       ],
       "money": {
-        "cycle": null,
+        "cycle": 2026,
         "candidateId": "H0AL07086",
         "fecUrl": "https://www.fec.gov/data/candidate/H0AL07086/",
         "raised": 2496300.98,
