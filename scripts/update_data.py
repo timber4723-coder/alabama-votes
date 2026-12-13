@@ -39,7 +39,7 @@ LEGISLATORS_URL = "https://unitedstates.github.io/congress-legislators/legislato
 COMMITTEES_URL = "https://unitedstates.github.io/congress-legislators/committees-current.json"
 MEMBERSHIP_URL = "https://unitedstates.github.io/congress-legislators/committee-membership-current.json"
 SPONSORED_API = "https://api.congress.gov/v3/member/{id}/sponsored-legislation?format=json&limit=250&offset={off}&api_key={k}"
-FEC_TOTALS_API = "https://api.open.fec.gov/v1/candidate/{id}/totals/?sort=-cycle&per_page=6&api_key={k}"
+FEC_TOTALS_API = "https://api.open.fec.gov/v1/candidate/{id}/totals/?election_full=false&sort=-cycle&per_page=20&api_key={k}"
 FEC_PAGE = "https://www.fec.gov/data/candidate/{id}/"
 SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
 EXECUTIVE_URL = "https://unitedstates.github.io/congress-legislators/executive.json"
@@ -669,12 +669,11 @@ def load_fec(m):
         raw = fetch(FEC_TOTALS_API.format(id=cid, k=API_KEY))
         if raw is None:
             continue
+        # Two-year reporting periods; keep the newest one that has money in it (don't trust result order)
         for r in json.loads(raw).get("results", []) or []:
-            if (r.get("receipts") or 0) > 0:
-                cycle = r.get("cycle") or r.get("candidate_election_year") or r.get("election_year") or 0
-                if not best or cycle > (best["cycle"] or 0):
-                    best = {"cycle": cycle or None, "candidateId": cid, "raw": r}
-                break
+            cycle = r.get("cycle") or 0
+            if (r.get("receipts") or 0) > 0 and (not best or cycle > (best["cycle"] or 0)):
+                best = {"cycle": cycle or None, "candidateId": cid, "raw": r}
     if not best:
         return None
     r = best["raw"]

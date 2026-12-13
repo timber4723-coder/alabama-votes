@@ -287,7 +287,8 @@
     el.innerHTML = `
       <h2>Campaign money</h2>
       <p class="muted small">From the member's campaign committee filings with the Federal Election Commission,
-        ${f.cycle ? `election cycle ending ${esc(f.cycle)}` : ""}${f.to ? `, reported through ${esc(fmtDate(f.to))}` : ""}.</p>
+        ${f.cycle ? `for the ${esc(f.cycle - 1)}–${esc(f.cycle)} two-year reporting period` : ""}${f.to ? `, reported through ${esc(fmtDate(f.to))}` : ""}.
+        Every member is shown for the same period so the numbers can be compared.</p>
       <div class="stats">
         <div class="stat"><div class="num">${money(f.raised)}</div><div class="lbl">Raised</div></div>
         <div class="stat"><div class="num">${money(f.spent)}</div><div class="lbl">Spent</div></div>
