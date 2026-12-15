@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alabama in Congress: Voting Records</title>
   <meta name="description" content="How Alabama's U.S. Senators and Representatives vote: roll-call votes, party-line voting, and missed votes, from official House and Senate records.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -12,21 +15,39 @@
     <div class="wrap">
       <a class="brand" href="./">Alabama in Congress</a>
       <nav class="nav"><a href="./">Members</a><a href="recent.html">Votes</a><a href="learn.html">How it works</a><a href="./#about">About</a></nav>
-      <p class="tagline">How Alabama's senators and representatives vote, from official House and Senate records.</p>
     </div>
   </header>
 
   <main class="wrap">
+    <section class="hero">
+      <h1>How do Alabama's members of Congress vote?</h1>
+      <p class="lead">Nine people represent Alabama in Washington: two senators and seven representatives. Here's every vote they've cast since 2023, explained in plain English and checked against official records.</p>
+      <ul id="faces" class="faces" aria-label="Alabama's members of Congress"></ul>
+      <ul class="paths">
+        <li><a href="recent.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>
+          <div>See the latest votes<span>What Congress voted on this week, and how Alabama voted</span></div></a></li>
+        <li><a href="recent.html#issues">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <div>Look up an issue<span>Guns, taxes, veterans, immigration and hundreds more</span></div></a></li>
+        <li><a href="learn.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M19 10v9M9.5 10v9M14.5 10v9M3 21h18"/></svg>
+          <div>Learn how Congress works<span>Who's in charge, how bills become law, what votes mean</span></div></a></li>
+      </ul>
+    </section>
+
     <p id="updated" class="muted small"></p>
     <div id="status" class="notice" hidden></div>
 
     <section>
-      <h2>U.S. Senate</h2>
+      <h2>Your senators</h2>
+      <p class="section-note">Both senators represent the whole state.</p>
       <div id="senate" class="grid"></div>
     </section>
 
     <section>
-      <h2>U.S. House</h2>
+      <h2>Your representatives</h2>
+      <p class="section-note">Each one represents a single district. <a href="https://www.house.gov/representatives/find-your-representative" rel="noopener">Not sure which district you live in?</a></p>
       <div id="house" class="grid"></div>
     </section>
 
@@ -35,7 +56,7 @@
     <section id="latest-section" hidden>
       <h2>Latest votes</h2>
       <ol id="latest" class="votes"></ol>
-      <p><a href="recent.html">See all recent votes →</a></p>
+      <p><a href="recent.html">See all recent votes</a></p>
     </section>
 
     <section id="about" class="about">
@@ -78,6 +99,7 @@
   <footer class="wrap muted small site-footer">
     <div>Independent nonpartisan project · Data from official public records</div>
     <div id="footer-links"></div>
+    <div class="signature">Built in Alabama by <a href="https://baileysites.com" rel="noopener">Bailey Sites</a></div>
   </footer>
 
   <script src="assets/app.js"></script>

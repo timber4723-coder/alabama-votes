@@ -1,30 +1,35 @@
 :root {
-  --bg: #f7f7f5;
+  /* Alabama palette: pine woods + yellowhammer gold (state bird). Party red/blue only on party labels. */
+  --bg: #f3f6f2;
   --card: #ffffff;
-  --text: #1c1d1f;
-  --muted: #62656b;
-  --line: #e2e2de;
-  --accent: #1f4e79;
-  --rep: #a62b2b;
-  --dem: #2a4fa0;
+  --text: #17241e;
+  --muted: #56645d;
+  --line: #dbe3dc;
+  --accent: #1f5c45;
+  --accent-soft: #e6efe9;
+  --gold: #e3a82b;
+  --rep: #a63232;
+  --dem: #2b52a3;
   --ind: #5c5c5c;
   --yea: #1d7a46;
-  --nay: #a62b2b;
+  --nay: #a63232;
   --nv: #8a6d1f;
-  --radius: 12px;
+  --radius: 14px;
+  --font: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #141517; --card: #1e2023; --text: #ececec; --muted: #a2a5ab; --line: #2f3236;
-    --accent: #8db8e3; --rep: #e07a7a; --dem: #8aa9ea; --ind: #b0b0b0;
-    --yea: #5cc78a; --nay: #e07a7a; --nv: #d7b75a;
+    --bg: #111814; --card: #19221d; --text: #e7eee9; --muted: #a2b0a8; --line: #2a362f;
+    --accent: #7cc4a0; --accent-soft: #1f2e26; --gold: #e8b54a;
+    --rep: #e58585; --dem: #8eabeb; --ind: #b0b0b0;
+    --yea: #63c991; --nay: #e58585; --nv: #d9b95c;
   }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
-  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font: 16px/1.55 var(--font);
 }
 a { color: var(--accent); }
 .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
@@ -133,7 +138,7 @@ footer { padding: 32px 16px 40px; }
 
 /* recent votes */
 #chamber-filter { margin: 12px 0 4px; }
-.chamber { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.chamber { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
 .explain {
   margin: 6px 0; padding: 6px 10px; border-left: 3px solid var(--accent);
   background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 0 6px 6px 0;
@@ -217,7 +222,7 @@ a.chip { text-decoration: none; display: inline-block; }
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 10px 12px; text-align: center; width: 100%;
 }
-.chain .role { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.chain .role { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
 .chain .who { font-weight: 650; margin-top: 2px; }
 .chain .note { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
 .chain .root { max-width: 360px; border: 2px solid var(--accent); }
@@ -261,3 +266,56 @@ a.chip { text-decoration: none; display: inline-block; }
 .summary p { margin: 6px 0; }
 .issue-vote { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 10px; display: grid; gap: 2px; }
 .limits ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; }
+.group-head { list-style: none; padding: 8px 2px 0; }
+.group-head h3 { margin: 12px 0 2px; font-size: 1rem; }
+
+
+/* ===================== friendlier look ===================== */
+h1, h2, h3, .brand { letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; font-weight: 800; margin: 36px 0 6px; }
+.section-note { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; }
+
+.site-header { background: var(--accent); border-bottom: 4px solid var(--gold); padding: 14px 0 12px; }
+.site-header .brand { color: #fff; font-weight: 800; font-size: 1.3rem; }
+.site-header .nav a { color: #e3efe8; }
+.site-header .nav a[aria-current="page"] { color: #fff; box-shadow: inset 0 -2px 0 var(--gold); }
+@media (prefers-color-scheme: dark) {
+  .site-header { background: #16251d; }
+}
+
+/* home hero: the delegation's faces come first */
+.hero { padding: 28px 0 8px; }
+.hero h1 { font-size: clamp(1.75rem, 6vw, 2.6rem); line-height: 1.12; font-weight: 800; margin: 0 0 12px; max-width: 18ch; }
+.hero .lead { font-size: 1.05rem; color: var(--muted); max-width: 60ch; margin: 0 0 20px; }
+.faces { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 14px 10px; margin: 0 0 24px; padding: 0; list-style: none; max-width: 760px; }
+.faces a { display: grid; justify-items: center; gap: 6px; text-decoration: none; color: var(--text); font-size: 0.82rem; font-weight: 600; text-align: center; }
+.faces .face {
+  width: 68px; height: 68px; border-radius: 50%; overflow: hidden; background: var(--line);
+  border: 3px solid var(--card); box-shadow: 0 0 0 2px var(--line); position: relative;
+}
+.faces .face img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.faces .face.nophoto::after { content: attr(data-initials); position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; color: var(--muted); }
+.faces a:hover .face, .faces a:focus-visible .face { box-shadow: 0 0 0 3px var(--gold); }
+.faces .seat { font-weight: 400; color: var(--muted); font-size: 0.75rem; margin-top: -4px; }
+
+.paths { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 8px; max-width: 520px; }
+.paths a {
+  display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px;
+  background: var(--card); border: 1px solid var(--line); color: var(--text); text-decoration: none; font-weight: 600;
+}
+.paths a:hover, .paths a:focus-visible { border-color: var(--accent); }
+.paths svg { flex: 0 0 auto; width: 26px; height: 26px; color: var(--accent); }
+.paths span { display: block; font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+
+/* member cards: person first, numbers as plain sentences */
+.card { padding: 14px; gap: 14px; border-radius: var(--radius); }
+.card .name { font-size: 1.05rem; font-weight: 700; }
+.card .photo { width: 84px; height: 104px; border-radius: 12px; }
+.mini-stats { display: grid; gap: 2px; font-size: 0.85rem; margin-top: 6px; }
+
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* signature */
+.signature { margin-top: 6px; }
+.signature a { color: var(--text); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--gold); }

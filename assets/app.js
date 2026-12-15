@@ -98,7 +98,16 @@
     document.getElementById("updated").textContent =
       "Updated " + new Date(meta.updated).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" }) +
       " · " + meta.houseVotes.toLocaleString() + " House and " + meta.senateVotes.toLocaleString() +
-      " Senate roll-call votes since " + meta.since;
+      " Senate roll-call votes since " + meta.since + ".";
+
+    // faces strip at the top
+    const facesEl = document.getElementById("faces");
+    if (facesEl) {
+      facesEl.innerHTML = meta.members.map(m => `<li><a href="member.html?id=${encodeURIComponent(m.id)}">
+        <span class="face" data-initials="${esc(initials(m.name))}"><img src="${esc(m.photo)}" alt="" loading="lazy"
+          onerror="this.parentNode.classList.add('nophoto'); this.remove();"></span>
+        ${esc(m.last)}<span class="seat">${m.chamber === "senate" ? "Senator" : "District " + esc(m.district || "AL")}</span></a></li>`).join("");
+    }
 
     for (const chamber of ["senate", "house"]) {
       const grid = document.getElementById(chamber);
@@ -111,9 +120,8 @@
             <div class="muted small">${esc(role(m))}</div>
             ${partyBadge(m)}
             <div class="mini-stats">
-              <span><b>${pct(s.partyLinePct)}</b> party-line</span>
-              <span><b>${pct(s.missedPct)}</b> missed</span>
-              <span><b>${(s.total || 0).toLocaleString()}</b> votes</span>
+              <span>Sided with their party <b>${pct(s.partyLinePct)}</b> of the time</span>
+              <span>Missed <b>${pct(s.missedPct)}</b> of votes</span>
             </div>
           </div>
         </a>`;
@@ -134,11 +142,11 @@
     const s = m.stats || {};
     document.getElementById("stats").innerHTML = `
       <div class="stat"><div class="num">${pct(s.partyLinePct)}</div>
-        <div class="lbl">Party-line votes</div>
-        <div class="sub">${(s.withParty || 0).toLocaleString()} of ${(s.partyVotes || 0).toLocaleString()} party-unity votes</div></div>
+        <div class="lbl">Sided with their party</div>
+        <div class="sub">on ${(s.withParty || 0).toLocaleString()} of ${(s.partyVotes || 0).toLocaleString()} votes where the parties split</div></div>
       <div class="stat"><div class="num">${pct(s.missedPct)}</div>
         <div class="lbl">Missed votes</div>
-        <div class="sub">${(s.missed || 0).toLocaleString()} of ${(s.total || 0).toLocaleString()}</div></div>
+        <div class="sub">${(s.missed || 0).toLocaleString()} of ${(s.total || 0).toLocaleString()} votes since ${s.firstVote ? esc(s.firstVote.slice(0, 4)) : "2023"}</div></div>
       <div class="stat"><div class="num">${(m.billCounts && m.billCounts.sponsored || 0).toLocaleString()}</div>
         <div class="lbl">Bills sponsored</div>
         <div class="sub">${(m.billCounts && m.billCounts.law || 0)} became law</div></div>`;
@@ -275,8 +283,9 @@
     draw();
   }
 
-  function renderMoney(m) {
+  function renderMoney(m, allMembers) {
     const el = document.getElementById("tab-money");
+    const latestCycle = Math.max(0, ...(allMembers || []).map(x => (x.money && x.money.cycle) || 0));
     const f = m.money;
     if (!f) {
       el.innerHTML = `<h2>Campaign money</h2><p class="muted">No FEC campaign finance totals available for this member yet.</p>`;
@@ -288,7 +297,7 @@
       <h2>Campaign money</h2>
       <p class="muted small">From the member's campaign committee filings with the Federal Election Commission,
         ${f.cycle ? `for the ${esc(f.cycle - 1)}–${esc(f.cycle)} two-year reporting period` : ""}${f.to ? `, reported through ${esc(fmtDate(f.to))}` : ""}.
-        Every member is shown for the same period so the numbers can be compared.</p>
+        ${f.cycle && f.cycle < latestCycle ? `This campaign committee has no money reported for the newest period, so its most recent one is shown instead.` : `Every member is shown for the same period so the numbers can be compared.`}</p>
       <div class="stats">
         <div class="stat"><div class="num">${money(f.raised)}</div><div class="lbl">Raised</div></div>
         <div class="stat"><div class="num">${money(f.spent)}</div><div class="lbl">Spent</div></div>
@@ -351,7 +360,7 @@
     show(location.hash.slice(1));
 
     renderOverview(m, byId);
-    renderMoney(m);
+    renderMoney(m, meta.members);
     const [rows, bills] = await Promise.all([
       getJSON("data/members/" + encodeURIComponent(m.id) + ".json").catch(() => []),
       getJSON("data/members/" + encodeURIComponent(m.id) + "-bills.json").catch(() => []),
@@ -600,12 +609,20 @@
     if (!data) return;
     const broad = issueState.index.broad || 25;
     const rows = data.bills.map(b => ({ b, votes: issueState.all ? b.votes : b.votes.filter(v => v.fin) }));
-    const visible = rows.filter(r => r.votes.length);
+    const shown = rows.filter(r => r.votes.length);
+    // Focused bills first; giant bills that touch many topics go after, under their own heading
+    const visible = [...shown.filter(r => r.b.nsub < broad), ...shown.filter(r => r.b.nsub >= broad)];
     const hidden = rows.length - visible.length;
     document.getElementById("issue-title").textContent = data.name;
     document.getElementById("issue-meta").textContent =
       `Official Library of Congress topic · ${data.bills.length} bill${data.bills.length === 1 ? "" : "s"} with recorded votes since 2023`;
-    document.getElementById("issue-bills").innerHTML = visible.slice(0, issueState.shown).map(({ b, votes }) => `<li class="vote">
+    let dividerDone = false;
+    document.getElementById("issue-bills").innerHTML = visible.slice(0, issueState.shown).map(({ b, votes }) => {
+      const divider = (!dividerDone && b.nsub >= broad)
+        ? (dividerDone = true, `<li class="group-head"><h3>Also included in large bills</h3>
+            <p class="small muted">These bills cover dozens of topics at once, like yearly spending bills. This topic is only one small part of each.</p></li>`)
+        : "";
+      return divider + `<li class="vote">
       <div class="vote-title">${b.bl ? `<a href="${esc(b.bl)}" rel="noopener"><b>${esc(b.b)}</b></a>` : `<b>${esc(b.b || "")}</b>`}
         <span class="muted small">(${esc(b.c)}th Congress)</span> · ${esc(b.t)}</div>
       ${b.nsub >= broad ? `<div class="broad small"><b>Covers many topics:</b> the Library of Congress tagged this bill with ${b.nsub} topics, so votes on it may have been mostly about other parts of the bill.</div>` : ""}
@@ -614,7 +631,7 @@
           <p class="muted">Congressional Research Service summary${b.sum.version ? ", " + esc(b.sum.version) + " version" : ""}${b.sum.date ? " (" + esc(fmtDate(b.sum.date)) + ")" : ""}. Summaries describe the bill as written at that stage.</p>
         </details>` : `<div class="small muted">No official summary yet. ${b.bl ? `<a href="${esc(b.bl)}" rel="noopener">Read the bill on Congress.gov</a>` : ""}</div>`}
       ${votes.map(issueVoteHTML).join("")}
-    </li>`).join("") || `<p class="muted">No final votes on this topic. Turn on "Include procedural and amendment votes" to see the rest.</p>`;
+    </li>`; }).join("") || `<p class="muted">No final votes on this topic. Turn on "Include procedural and amendment votes" to see the rest.</p>`;
     document.getElementById("issue-hidden").textContent = !issueState.all && hidden
       ? `${hidden} more bill${hidden === 1 ? "" : "s"} on this topic had only procedural or amendment votes. Turn on the switch above to see them.` : "";
     document.getElementById("issue-more").hidden = visible.length <= issueState.shown;

@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 240      # first run downloads ~4 years of votes; later runs take a few minutes
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
 
@@ -56,4 +56,13 @@ jobs:
         with:
           path: .
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true      # GitHub sometimes has brief hiccups here...
+
+      - name: Wait a minute before retrying
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - id: deploy_retry              # ...so try once more before calling it a failure
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
