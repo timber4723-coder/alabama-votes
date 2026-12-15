@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14T12:04+00:00",
+  "updated": "2026-12-15T11:43+00:00",
   "since": 2023,
-  "houseVotes": 1958,
-  "senateVotes": 1656,
+  "houseVotes": 1960,
+  "senateVotes": 1657,
   "members": [
     {
       "id": "B001319",
@@ -23,15 +23,15 @@
         "contactForm": "https://www.britt.senate.gov/contact/"
       },
       "stats": {
-        "total": 1656,
-        "cast": 1591,
+        "total": 1657,
+        "cast": 1592,
         "missed": 65,
         "missedPct": 3.9,
         "partyVotes": 1367,
         "withParty": 1361,
         "partyLinePct": 99.6,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Nominations": 897,
           "Procedural": 255,
@@ -53,9 +53,9 @@
           "Housing and Community Development": 7,
           "Education": 5,
           "Sports and Recreation": 5,
+          "Agriculture and Food": 4,
           "Social Welfare": 4,
           "Emergency Management": 3,
-          "Agriculture and Food": 3,
           "Labor and Employment": 2,
           "Animals": 2,
           "Treaties": 2,
@@ -212,15 +212,15 @@
         "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
       },
       "stats": {
-        "total": 1656,
+        "total": 1657,
         "cast": 1532,
-        "missed": 124,
+        "missed": 125,
         "missedPct": 7.5,
         "partyVotes": 1315,
         "withParty": 1311,
         "partyLinePct": 99.7,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Nominations": 851,
           "Procedural": 253,
@@ -381,15 +381,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1958,
+        "total": 1960,
         "cast": 1931,
-        "missed": 27,
-        "missedPct": 1.4,
+        "missed": 29,
+        "missedPct": 1.5,
         "partyVotes": 1331,
         "withParty": 1320,
         "partyLinePct": 99.2,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Economics and Public Finance": 338,
           "Congress": 337,
@@ -551,15 +551,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 717,
-        "cast": 704,
+        "total": 719,
+        "cast": 706,
         "missed": 13,
         "missedPct": 1.8,
         "partyVotes": 484,
         "withParty": 455,
         "partyLinePct": 94.0,
         "firstVote": "2025-01-03",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Congress": 173,
           "Economics and Public Finance": 71,
@@ -577,8 +577,8 @@
           "Agriculture and Food": 15,
           "Labor and Employment": 13,
           "Science, Technology, Communications": 12,
+          "Taxation": 9,
           "Transportation and Public Works": 8,
-          "Taxation": 8,
           "Health": 8,
           "Procedural": 7,
           "Emergency Management": 7,
@@ -587,11 +587,11 @@
           "Civil Rights and Liberties, Minority Issues": 5,
           "Families": 5,
           "Animals": 4,
+          "Other": 4,
           "Social Welfare": 3,
           "Foreign Trade and International Finance": 3,
           "Housing and Community Development": 3,
           "Arts, Culture, Religion": 3,
-          "Other": 3,
           "Water Resources Development": 2
         }
       },
@@ -599,12 +599,17 @@
         {
           "id": "S001185",
           "pct": 97.5,
-          "n": 688
+          "n": 690
         },
         {
           "id": "R000575",
-          "pct": 35.2,
-          "n": 677
+          "pct": 35.3,
+          "n": 678
+        },
+        {
+          "id": "A000055",
+          "pct": 35.1,
+          "n": 683
         },
         {
           "id": "S001220",
@@ -612,14 +617,9 @@
           "n": 685
         },
         {
-          "id": "A000055",
-          "pct": 34.9,
-          "n": 681
-        },
-        {
           "id": "P000609",
-          "pct": 33.1,
-          "n": 691
+          "pct": 33.3,
+          "n": 693
         },
         {
           "id": "M001212",
@@ -717,15 +717,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1958,
-        "cast": 1902,
-        "missed": 56,
+        "total": 1960,
+        "cast": 1903,
+        "missed": 57,
         "missedPct": 2.9,
         "partyVotes": 1317,
         "withParty": 1232,
         "partyLinePct": 93.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Congress": 330,
           "Economics and Public Finance": 329,
@@ -745,7 +745,7 @@
           "Health": 32,
           "Emergency Management": 32,
           "Science, Technology, Communications": 27,
-          "Taxation": 23,
+          "Taxation": 24,
           "Labor and Employment": 21,
           "Agriculture and Food": 17,
           "Law": 13,
@@ -765,7 +765,7 @@
         {
           "id": "A000055",
           "pct": 96.2,
-          "n": 1832
+          "n": 1833
         },
         {
           "id": "S001220",
@@ -775,7 +775,7 @@
         {
           "id": "P000609",
           "pct": 92.0,
-          "n": 1845
+          "n": 1846
         },
         {
           "id": "M001212",
@@ -784,13 +784,13 @@
         },
         {
           "id": "F000481",
-          "pct": 35.2,
-          "n": 677
+          "pct": 35.3,
+          "n": 678
         },
         {
           "id": "S001185",
           "pct": 35.1,
-          "n": 1789
+          "n": 1790
         }
       ],
       "committees": [
@@ -856,15 +856,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1958,
-        "cast": 1909,
+        "total": 1960,
+        "cast": 1911,
         "missed": 49,
         "missedPct": 2.5,
         "partyVotes": 1325,
         "withParty": 1252,
         "partyLinePct": 94.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Economics and Public Finance": 335,
           "Congress": 334,
@@ -884,7 +884,7 @@
           "Emergency Management": 35,
           "Health": 32,
           "Science, Technology, Communications": 26,
-          "Taxation": 23,
+          "Taxation": 24,
           "Labor and Employment": 22,
           "Agriculture and Food": 17,
           "Law": 14,
@@ -896,15 +896,15 @@
           "Arts, Culture, Religion": 7,
           "Water Resources Development": 5,
           "Social Welfare": 4,
-          "Housing and Community Development": 3,
-          "Other": 3
+          "Other": 4,
+          "Housing and Community Development": 3
         }
       },
       "agree": [
         {
           "id": "R000575",
           "pct": 96.2,
-          "n": 1832
+          "n": 1833
         },
         {
           "id": "S001220",
@@ -914,7 +914,7 @@
         {
           "id": "P000609",
           "pct": 92.6,
-          "n": 1853
+          "n": 1855
         },
         {
           "id": "M001212",
@@ -923,13 +923,13 @@
         },
         {
           "id": "F000481",
-          "pct": 34.9,
-          "n": 681
+          "pct": 35.1,
+          "n": 683
         },
         {
           "id": "S001185",
           "pct": 34.2,
-          "n": 1797
+          "n": 1799
         }
       ],
       "committees": [
@@ -1008,15 +1008,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1958,
+        "total": 1960,
         "cast": 1927,
-        "missed": 31,
-        "missedPct": 1.6,
+        "missed": 33,
+        "missedPct": 1.7,
         "partyVotes": 1331,
         "withParty": 1297,
         "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Economics and Public Finance": 336,
           "Congress": 333,
@@ -1174,15 +1174,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1958,
-        "cast": 1926,
+        "total": 1960,
+        "cast": 1928,
         "missed": 32,
         "missedPct": 1.6,
         "partyVotes": 1324,
         "withParty": 1311,
         "partyLinePct": 99.0,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Economics and Public Finance": 338,
           "Congress": 336,
@@ -1202,7 +1202,7 @@
           "Emergency Management": 35,
           "Health": 34,
           "Science, Technology, Communications": 28,
-          "Taxation": 24,
+          "Taxation": 25,
           "Labor and Employment": 22,
           "Agriculture and Food": 16,
           "Law": 14,
@@ -1214,8 +1214,8 @@
           "Arts, Culture, Religion": 6,
           "Water Resources Development": 5,
           "Social Welfare": 5,
-          "Housing and Community Development": 3,
-          "Other": 3
+          "Other": 4,
+          "Housing and Community Development": 3
         }
       },
       "agree": [
@@ -1232,22 +1232,22 @@
         {
           "id": "A000055",
           "pct": 92.6,
-          "n": 1853
+          "n": 1855
         },
         {
           "id": "R000575",
           "pct": 92.0,
-          "n": 1845
+          "n": 1846
         },
         {
           "id": "F000481",
-          "pct": 33.1,
-          "n": 691
+          "pct": 33.3,
+          "n": 693
         },
         {
           "id": "S001185",
-          "pct": 28.4,
-          "n": 1807
+          "pct": 28.5,
+          "n": 1809
         }
       ],
       "committees": [
@@ -1340,15 +1340,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1958,
-        "cast": 1866,
+        "total": 1960,
+        "cast": 1868,
         "missed": 92,
         "missedPct": 4.7,
         "partyVotes": 1283,
         "withParty": 1249,
         "partyLinePct": 97.3,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-11",
+        "lastVote": "2026-12-14",
         "topics": {
           "Congress": 328,
           "Economics and Public Finance": 304,
@@ -1368,7 +1368,7 @@
           "Health": 33,
           "Emergency Management": 32,
           "Science, Technology, Communications": 26,
-          "Taxation": 24,
+          "Taxation": 25,
           "Labor and Employment": 21,
           "Agriculture and Food": 17,
           "Law": 13,
@@ -1380,25 +1380,25 @@
           "Arts, Culture, Religion": 7,
           "Water Resources Development": 5,
           "Social Welfare": 4,
-          "Housing and Community Development": 3,
-          "Other": 3
+          "Other": 4,
+          "Housing and Community Development": 3
         }
       },
       "agree": [
         {
           "id": "F000481",
           "pct": 97.5,
-          "n": 688
+          "n": 690
         },
         {
           "id": "R000575",
           "pct": 35.1,
-          "n": 1789
+          "n": 1790
         },
         {
           "id": "A000055",
           "pct": 34.2,
-          "n": 1797
+          "n": 1799
         },
         {
           "id": "S001220",
@@ -1407,8 +1407,8 @@
         },
         {
           "id": "P000609",
-          "pct": 28.4,
-          "n": 1807
+          "pct": 28.5,
+          "n": 1809
         },
         {
           "id": "M001212",
