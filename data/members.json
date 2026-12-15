@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T11:43+00:00",
+  "updated": "2026-12-15T21:50+00:00",
   "since": 2023,
   "houseVotes": 1960,
-  "senateVotes": 1657,
+  "senateVotes": 1658,
   "members": [
     {
       "id": "B001319",
@@ -23,17 +23,17 @@
         "contactForm": "https://www.britt.senate.gov/contact/"
       },
       "stats": {
-        "total": 1657,
-        "cast": 1592,
+        "total": 1658,
+        "cast": 1593,
         "missed": 65,
         "missedPct": 3.9,
-        "partyVotes": 1367,
-        "withParty": 1361,
+        "partyVotes": 1368,
+        "withParty": 1362,
         "partyLinePct": 99.6,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
-          "Nominations": 897,
+          "Nominations": 898,
           "Procedural": 255,
           "Economics and Public Finance": 128,
           "International Affairs": 57,
@@ -70,8 +70,8 @@
       "agree": [
         {
           "id": "T000278",
-          "pct": 95.7,
-          "n": 1482
+          "pct": 95.8,
+          "n": 1483
         }
       ],
       "committees": [
@@ -212,17 +212,17 @@
         "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
       },
       "stats": {
-        "total": 1657,
-        "cast": 1532,
+        "total": 1658,
+        "cast": 1533,
         "missed": 125,
         "missedPct": 7.5,
-        "partyVotes": 1315,
-        "withParty": 1311,
+        "partyVotes": 1316,
+        "withParty": 1312,
         "partyLinePct": 99.7,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
-          "Nominations": 851,
+          "Nominations": 852,
           "Procedural": 253,
           "Economics and Public Finance": 130,
           "International Affairs": 53,
@@ -259,8 +259,8 @@
       "agree": [
         {
           "id": "B001319",
-          "pct": 95.7,
-          "n": 1482
+          "pct": 95.8,
+          "n": 1483
         }
       ],
       "committees": [
