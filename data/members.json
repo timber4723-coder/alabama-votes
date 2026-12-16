@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T21:50+00:00",
+  "updated": "2026-12-16T10:49+00:00",
   "since": 2023,
-  "houseVotes": 1960,
+  "houseVotes": 1967,
   "senateVotes": 1658,
   "members": [
     {
@@ -381,18 +381,18 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1960,
-        "cast": 1931,
+        "total": 1967,
+        "cast": 1938,
         "missed": 29,
         "missedPct": 1.5,
-        "partyVotes": 1331,
-        "withParty": 1320,
+        "partyVotes": 1338,
+        "withParty": 1327,
         "partyLinePct": 99.2,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
+          "Congress": 338,
           "Economics and Public Finance": 338,
-          "Congress": 337,
           "Armed Forces and National Security": 183,
           "Energy": 148,
           "International Affairs": 147,
@@ -419,42 +419,43 @@
           "Animals": 8,
           "Families": 8,
           "Arts, Culture, Religion": 7,
+          "Other": 7,
           "Water Resources Development": 5,
           "Social Welfare": 5,
           "Housing and Community Development": 3,
-          "Other": 3
+          "Sports and Recreation": 2
         }
       },
       "agree": [
         {
           "id": "P000609",
-          "pct": 93.3,
-          "n": 1874
+          "pct": 93.4,
+          "n": 1881
         },
         {
           "id": "S001220",
-          "pct": 90.1,
-          "n": 1873
+          "pct": 90.2,
+          "n": 1880
         },
         {
           "id": "A000055",
-          "pct": 87.5,
-          "n": 1862
+          "pct": 87.6,
+          "n": 1869
         },
         {
           "id": "R000575",
           "pct": 86.5,
-          "n": 1850
+          "n": 1857
         },
         {
           "id": "F000481",
-          "pct": 29.3,
-          "n": 680
+          "pct": 29.0,
+          "n": 687
         },
         {
           "id": "S001185",
-          "pct": 23.0,
-          "n": 1811
+          "pct": 22.9,
+          "n": 1818
         }
       ],
       "committees": [
@@ -551,17 +552,17 @@
         "contactForm": null
       },
       "stats": {
-        "total": 719,
-        "cast": 706,
+        "total": 726,
+        "cast": 713,
         "missed": 13,
         "missedPct": 1.8,
-        "partyVotes": 484,
-        "withParty": 455,
-        "partyLinePct": 94.0,
+        "partyVotes": 491,
+        "withParty": 462,
+        "partyLinePct": 94.1,
         "firstVote": "2025-01-03",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
-          "Congress": 173,
+          "Congress": 174,
           "Economics and Public Finance": 71,
           "Armed Forces and National Security": 62,
           "Energy": 39,
@@ -580,6 +581,7 @@
           "Taxation": 9,
           "Transportation and Public Works": 8,
           "Health": 8,
+          "Other": 8,
           "Procedural": 7,
           "Emergency Management": 7,
           "Law": 7,
@@ -587,44 +589,44 @@
           "Civil Rights and Liberties, Minority Issues": 5,
           "Families": 5,
           "Animals": 4,
-          "Other": 4,
           "Social Welfare": 3,
           "Foreign Trade and International Finance": 3,
           "Housing and Community Development": 3,
           "Arts, Culture, Religion": 3,
-          "Water Resources Development": 2
+          "Water Resources Development": 2,
+          "Sports and Recreation": 2
         }
       },
       "agree": [
         {
           "id": "S001185",
-          "pct": 97.5,
-          "n": 690
+          "pct": 97.6,
+          "n": 697
         },
         {
           "id": "R000575",
-          "pct": 35.3,
-          "n": 678
-        },
-        {
-          "id": "A000055",
-          "pct": 35.1,
-          "n": 683
-        },
-        {
-          "id": "S001220",
-          "pct": 35.0,
+          "pct": 34.9,
           "n": 685
         },
         {
+          "id": "A000055",
+          "pct": 34.8,
+          "n": 690
+        },
+        {
+          "id": "S001220",
+          "pct": 34.7,
+          "n": 692
+        },
+        {
           "id": "P000609",
-          "pct": 33.3,
-          "n": 693
+          "pct": 33.0,
+          "n": 700
         },
         {
           "id": "M001212",
-          "pct": 29.3,
-          "n": 680
+          "pct": 29.0,
+          "n": 687
         }
       ],
       "committees": [
@@ -717,17 +719,17 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1960,
-        "cast": 1903,
+        "total": 1967,
+        "cast": 1910,
         "missed": 57,
         "missedPct": 2.9,
-        "partyVotes": 1317,
-        "withParty": 1232,
-        "partyLinePct": 93.5,
+        "partyVotes": 1324,
+        "withParty": 1239,
+        "partyLinePct": 93.6,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
-          "Congress": 330,
+          "Congress": 331,
           "Economics and Public Finance": 329,
           "Armed Forces and National Security": 184,
           "Energy": 145,
@@ -755,42 +757,43 @@
           "Animals": 8,
           "Families": 8,
           "Arts, Culture, Religion": 7,
+          "Other": 7,
           "Water Resources Development": 5,
           "Social Welfare": 4,
           "Housing and Community Development": 3,
-          "Other": 3
+          "Sports and Recreation": 2
         }
       },
       "agree": [
         {
           "id": "A000055",
           "pct": 96.2,
-          "n": 1833
+          "n": 1840
         },
         {
           "id": "S001220",
           "pct": 95.1,
-          "n": 1845
+          "n": 1852
         },
         {
           "id": "P000609",
           "pct": 92.0,
-          "n": 1846
+          "n": 1853
         },
         {
           "id": "M001212",
           "pct": 86.5,
-          "n": 1850
-        },
-        {
-          "id": "F000481",
-          "pct": 35.3,
-          "n": 678
+          "n": 1857
         },
         {
           "id": "S001185",
-          "pct": 35.1,
-          "n": 1790
+          "pct": 35.0,
+          "n": 1797
+        },
+        {
+          "id": "F000481",
+          "pct": 34.9,
+          "n": 685
         }
       ],
       "committees": [
@@ -856,18 +859,18 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1960,
-        "cast": 1911,
+        "total": 1967,
+        "cast": 1918,
         "missed": 49,
         "missedPct": 2.5,
-        "partyVotes": 1325,
-        "withParty": 1252,
+        "partyVotes": 1332,
+        "withParty": 1259,
         "partyLinePct": 94.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
+          "Congress": 335,
           "Economics and Public Finance": 335,
-          "Congress": 334,
           "Armed Forces and National Security": 183,
           "Energy": 144,
           "International Affairs": 144,
@@ -893,43 +896,44 @@
           "Civil Rights and Liberties, Minority Issues": 10,
           "Animals": 8,
           "Families": 8,
+          "Other": 8,
           "Arts, Culture, Religion": 7,
           "Water Resources Development": 5,
           "Social Welfare": 4,
-          "Other": 4,
-          "Housing and Community Development": 3
+          "Housing and Community Development": 3,
+          "Sports and Recreation": 2
         }
       },
       "agree": [
         {
           "id": "R000575",
           "pct": 96.2,
-          "n": 1833
+          "n": 1840
         },
         {
           "id": "S001220",
           "pct": 95.9,
-          "n": 1856
+          "n": 1863
         },
         {
           "id": "P000609",
           "pct": 92.6,
-          "n": 1855
-        },
-        {
-          "id": "M001212",
-          "pct": 87.5,
           "n": 1862
         },
         {
+          "id": "M001212",
+          "pct": 87.6,
+          "n": 1869
+        },
+        {
           "id": "F000481",
-          "pct": 35.1,
-          "n": 683
+          "pct": 34.8,
+          "n": 690
         },
         {
           "id": "S001185",
-          "pct": 34.2,
-          "n": 1799
+          "pct": 34.1,
+          "n": 1806
         }
       ],
       "committees": [
@@ -1008,18 +1012,18 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1960,
-        "cast": 1927,
+        "total": 1967,
+        "cast": 1934,
         "missed": 33,
         "missedPct": 1.7,
-        "partyVotes": 1331,
-        "withParty": 1297,
-        "partyLinePct": 97.4,
+        "partyVotes": 1338,
+        "withParty": 1304,
+        "partyLinePct": 97.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
           "Economics and Public Finance": 336,
-          "Congress": 333,
+          "Congress": 334,
           "Armed Forces and National Security": 185,
           "International Affairs": 146,
           "Energy": 145,
@@ -1046,42 +1050,43 @@
           "Animals": 8,
           "Families": 8,
           "Arts, Culture, Religion": 7,
+          "Other": 7,
           "Water Resources Development": 5,
           "Social Welfare": 5,
           "Housing and Community Development": 3,
-          "Other": 3
+          "Sports and Recreation": 2
         }
       },
       "agree": [
         {
           "id": "A000055",
           "pct": 95.9,
-          "n": 1856
+          "n": 1863
         },
         {
           "id": "R000575",
           "pct": 95.1,
-          "n": 1845
+          "n": 1852
         },
         {
           "id": "P000609",
           "pct": 94.8,
-          "n": 1870
+          "n": 1877
         },
         {
           "id": "M001212",
-          "pct": 90.1,
-          "n": 1873
+          "pct": 90.2,
+          "n": 1880
         },
         {
           "id": "F000481",
-          "pct": 35.0,
-          "n": 685
+          "pct": 34.7,
+          "n": 692
         },
         {
           "id": "S001185",
-          "pct": 31.7,
-          "n": 1811
+          "pct": 31.6,
+          "n": 1818
         }
       ],
       "committees": [
@@ -1174,18 +1179,18 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1960,
-        "cast": 1928,
+        "total": 1967,
+        "cast": 1935,
         "missed": 32,
         "missedPct": 1.6,
-        "partyVotes": 1324,
-        "withParty": 1311,
+        "partyVotes": 1331,
+        "withParty": 1318,
         "partyLinePct": 99.0,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
           "Economics and Public Finance": 338,
-          "Congress": 336,
+          "Congress": 337,
           "Armed Forces and National Security": 180,
           "Energy": 147,
           "International Affairs": 145,
@@ -1211,43 +1216,44 @@
           "Civil Rights and Liberties, Minority Issues": 10,
           "Animals": 8,
           "Families": 8,
+          "Other": 8,
           "Arts, Culture, Religion": 6,
           "Water Resources Development": 5,
           "Social Welfare": 5,
-          "Other": 4,
-          "Housing and Community Development": 3
+          "Housing and Community Development": 3,
+          "Sports and Recreation": 2
         }
       },
       "agree": [
         {
           "id": "S001220",
           "pct": 94.8,
-          "n": 1870
+          "n": 1877
         },
         {
           "id": "M001212",
-          "pct": 93.3,
-          "n": 1874
+          "pct": 93.4,
+          "n": 1881
         },
         {
           "id": "A000055",
           "pct": 92.6,
-          "n": 1855
+          "n": 1862
         },
         {
           "id": "R000575",
           "pct": 92.0,
-          "n": 1846
+          "n": 1853
         },
         {
           "id": "F000481",
-          "pct": 33.3,
-          "n": 693
+          "pct": 33.0,
+          "n": 700
         },
         {
           "id": "S001185",
-          "pct": 28.5,
-          "n": 1809
+          "pct": 28.4,
+          "n": 1816
         }
       ],
       "committees": [
@@ -1340,17 +1346,17 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1960,
-        "cast": 1868,
+        "total": 1967,
+        "cast": 1875,
         "missed": 92,
         "missedPct": 4.7,
-        "partyVotes": 1283,
-        "withParty": 1249,
-        "partyLinePct": 97.3,
+        "partyVotes": 1290,
+        "withParty": 1256,
+        "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-14",
+        "lastVote": "2026-12-15",
         "topics": {
-          "Congress": 328,
+          "Congress": 329,
           "Economics and Public Finance": 304,
           "Armed Forces and National Security": 180,
           "Energy": 146,
@@ -1377,43 +1383,44 @@
           "Foreign Trade and International Finance": 10,
           "Animals": 8,
           "Families": 8,
+          "Other": 8,
           "Arts, Culture, Religion": 7,
           "Water Resources Development": 5,
           "Social Welfare": 4,
-          "Other": 4,
-          "Housing and Community Development": 3
+          "Housing and Community Development": 3,
+          "Sports and Recreation": 2
         }
       },
       "agree": [
         {
           "id": "F000481",
-          "pct": 97.5,
-          "n": 690
+          "pct": 97.6,
+          "n": 697
         },
         {
           "id": "R000575",
-          "pct": 35.1,
-          "n": 1790
+          "pct": 35.0,
+          "n": 1797
         },
         {
           "id": "A000055",
-          "pct": 34.2,
-          "n": 1799
+          "pct": 34.1,
+          "n": 1806
         },
         {
           "id": "S001220",
-          "pct": 31.7,
-          "n": 1811
+          "pct": 31.6,
+          "n": 1818
         },
         {
           "id": "P000609",
-          "pct": 28.5,
-          "n": 1809
+          "pct": 28.4,
+          "n": 1816
         },
         {
           "id": "M001212",
-          "pct": 23.0,
-          "n": 1811
+          "pct": 22.9,
+          "n": 1818
         }
       ],
       "committees": [
