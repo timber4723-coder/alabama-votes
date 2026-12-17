@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T10:49+00:00",
+  "updated": "2026-12-17T10:41+00:00",
   "since": 2023,
-  "houseVotes": 1967,
-  "senateVotes": 1658,
+  "houseVotes": 1981,
+  "senateVotes": 1664,
   "members": [
     {
       "id": "B001319",
@@ -23,17 +23,17 @@
         "contactForm": "https://www.britt.senate.gov/contact/"
       },
       "stats": {
-        "total": 1658,
-        "cast": 1593,
+        "total": 1664,
+        "cast": 1599,
         "missed": 65,
         "missedPct": 3.9,
-        "partyVotes": 1368,
-        "withParty": 1362,
+        "partyVotes": 1374,
+        "withParty": 1368,
         "partyLinePct": 99.6,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
-          "Nominations": 898,
+          "Nominations": 904,
           "Procedural": 255,
           "Economics and Public Finance": 128,
           "International Affairs": 57,
@@ -71,7 +71,7 @@
         {
           "id": "T000278",
           "pct": 95.8,
-          "n": 1483
+          "n": 1489
         }
       ],
       "committees": [
@@ -212,17 +212,17 @@
         "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
       },
       "stats": {
-        "total": 1658,
-        "cast": 1533,
+        "total": 1664,
+        "cast": 1539,
         "missed": 125,
         "missedPct": 7.5,
-        "partyVotes": 1316,
-        "withParty": 1312,
+        "partyVotes": 1322,
+        "withParty": 1318,
         "partyLinePct": 99.7,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
-          "Nominations": 852,
+          "Nominations": 858,
           "Procedural": 253,
           "Economics and Public Finance": 130,
           "International Affairs": 53,
@@ -260,7 +260,7 @@
         {
           "id": "B001319",
           "pct": 95.8,
-          "n": 1483
+          "n": 1489
         }
       ],
       "committees": [
@@ -381,34 +381,34 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1967,
-        "cast": 1938,
+        "total": 1981,
+        "cast": 1952,
         "missed": 29,
         "missedPct": 1.5,
-        "partyVotes": 1338,
-        "withParty": 1327,
+        "partyVotes": 1344,
+        "withParty": 1333,
         "partyLinePct": 99.2,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
           "Congress": 338,
           "Economics and Public Finance": 338,
-          "Armed Forces and National Security": 183,
-          "Energy": 148,
+          "Armed Forces and National Security": 185,
+          "Energy": 149,
           "International Affairs": 147,
-          "Government Operations and Politics": 99,
-          "Crime and Law Enforcement": 73,
+          "Government Operations and Politics": 100,
+          "Crime and Law Enforcement": 74,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 51,
-          "Public Lands and Natural Resources": 48,
+          "Public Lands and Natural Resources": 50,
           "Education": 47,
-          "Immigration": 43,
-          "Transportation and Public Works": 41,
+          "Immigration": 44,
+          "Transportation and Public Works": 42,
           "Procedural": 37,
           "Commerce": 36,
           "Emergency Management": 35,
           "Health": 33,
-          "Science, Technology, Communications": 27,
+          "Science, Technology, Communications": 28,
           "Taxation": 24,
           "Labor and Employment": 21,
           "Agriculture and Food": 16,
@@ -416,11 +416,11 @@
           "Foreign Trade and International Finance": 11,
           "Native Americans": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
+          "Other": 10,
           "Animals": 8,
           "Families": 8,
           "Arts, Culture, Religion": 7,
-          "Other": 7,
-          "Water Resources Development": 5,
+          "Water Resources Development": 6,
           "Social Welfare": 5,
           "Housing and Community Development": 3,
           "Sports and Recreation": 2
@@ -429,33 +429,33 @@
       "agree": [
         {
           "id": "P000609",
-          "pct": 93.4,
-          "n": 1881
+          "pct": 93.3,
+          "n": 1895
         },
         {
           "id": "S001220",
-          "pct": 90.2,
-          "n": 1880
+          "pct": 90.1,
+          "n": 1894
         },
         {
           "id": "A000055",
-          "pct": 87.6,
-          "n": 1869
+          "pct": 87.5,
+          "n": 1883
         },
         {
           "id": "R000575",
           "pct": 86.5,
-          "n": 1857
+          "n": 1871
         },
         {
           "id": "F000481",
-          "pct": 29.0,
-          "n": 687
+          "pct": 29.2,
+          "n": 701
         },
         {
           "id": "S001185",
-          "pct": 22.9,
-          "n": 1818
+          "pct": 23.1,
+          "n": 1832
         }
       ],
       "committees": [
@@ -552,36 +552,36 @@
         "contactForm": null
       },
       "stats": {
-        "total": 726,
-        "cast": 713,
+        "total": 740,
+        "cast": 727,
         "missed": 13,
         "missedPct": 1.8,
-        "partyVotes": 491,
-        "withParty": 462,
-        "partyLinePct": 94.1,
+        "partyVotes": 497,
+        "withParty": 468,
+        "partyLinePct": 94.2,
         "firstVote": "2025-01-03",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
           "Congress": 174,
           "Economics and Public Finance": 71,
-          "Armed Forces and National Security": 62,
-          "Energy": 39,
-          "Crime and Law Enforcement": 34,
+          "Armed Forces and National Security": 64,
+          "Energy": 40,
+          "Crime and Law Enforcement": 35,
           "Environmental Protection": 33,
-          "Public Lands and Natural Resources": 29,
-          "Government Operations and Politics": 28,
+          "Public Lands and Natural Resources": 31,
+          "Government Operations and Politics": 29,
           "International Affairs": 27,
           "Finance and Financial Sector": 27,
           "Commerce": 26,
-          "Immigration": 17,
+          "Immigration": 18,
           "Education": 16,
           "Agriculture and Food": 15,
+          "Science, Technology, Communications": 13,
           "Labor and Employment": 13,
-          "Science, Technology, Communications": 12,
+          "Other": 11,
+          "Transportation and Public Works": 9,
           "Taxation": 9,
-          "Transportation and Public Works": 8,
           "Health": 8,
-          "Other": 8,
           "Procedural": 7,
           "Emergency Management": 7,
           "Law": 7,
@@ -590,10 +590,10 @@
           "Families": 5,
           "Animals": 4,
           "Social Welfare": 3,
+          "Water Resources Development": 3,
           "Foreign Trade and International Finance": 3,
           "Housing and Community Development": 3,
           "Arts, Culture, Religion": 3,
-          "Water Resources Development": 2,
           "Sports and Recreation": 2
         }
       },
@@ -601,32 +601,32 @@
         {
           "id": "S001185",
           "pct": 97.6,
-          "n": 697
+          "n": 711
         },
         {
           "id": "R000575",
-          "pct": 34.9,
-          "n": 685
+          "pct": 35.5,
+          "n": 699
         },
         {
           "id": "A000055",
-          "pct": 34.8,
-          "n": 690
+          "pct": 35.4,
+          "n": 704
         },
         {
           "id": "S001220",
-          "pct": 34.7,
-          "n": 692
+          "pct": 35.3,
+          "n": 706
         },
         {
           "id": "P000609",
-          "pct": 33.0,
-          "n": 700
+          "pct": 33.5,
+          "n": 714
         },
         {
           "id": "M001212",
-          "pct": 29.0,
-          "n": 687
+          "pct": 29.2,
+          "n": 701
         }
       ],
       "committees": [
@@ -719,46 +719,46 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1967,
-        "cast": 1910,
+        "total": 1981,
+        "cast": 1924,
         "missed": 57,
         "missedPct": 2.9,
-        "partyVotes": 1324,
-        "withParty": 1239,
-        "partyLinePct": 93.6,
+        "partyVotes": 1330,
+        "withParty": 1244,
+        "partyLinePct": 93.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
           "Congress": 331,
           "Economics and Public Finance": 329,
-          "Armed Forces and National Security": 184,
-          "Energy": 145,
+          "Armed Forces and National Security": 186,
+          "Energy": 146,
           "International Affairs": 145,
-          "Government Operations and Politics": 95,
-          "Crime and Law Enforcement": 71,
+          "Government Operations and Politics": 96,
+          "Crime and Law Enforcement": 72,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 54,
+          "Public Lands and Natural Resources": 49,
           "Education": 47,
-          "Public Lands and Natural Resources": 47,
-          "Immigration": 43,
-          "Transportation and Public Works": 40,
+          "Immigration": 44,
+          "Transportation and Public Works": 41,
           "Commerce": 40,
           "Procedural": 36,
           "Health": 32,
           "Emergency Management": 32,
-          "Science, Technology, Communications": 27,
+          "Science, Technology, Communications": 28,
           "Taxation": 24,
           "Labor and Employment": 21,
           "Agriculture and Food": 17,
           "Law": 13,
           "Foreign Trade and International Finance": 11,
           "Native Americans": 11,
+          "Other": 10,
           "Civil Rights and Liberties, Minority Issues": 9,
           "Animals": 8,
           "Families": 8,
           "Arts, Culture, Religion": 7,
-          "Other": 7,
-          "Water Resources Development": 5,
+          "Water Resources Development": 6,
           "Social Welfare": 4,
           "Housing and Community Development": 3,
           "Sports and Recreation": 2
@@ -768,32 +768,32 @@
         {
           "id": "A000055",
           "pct": 96.2,
-          "n": 1840
+          "n": 1854
         },
         {
           "id": "S001220",
-          "pct": 95.1,
-          "n": 1852
+          "pct": 95.2,
+          "n": 1866
         },
         {
           "id": "P000609",
           "pct": 92.0,
-          "n": 1853
+          "n": 1867
         },
         {
           "id": "M001212",
           "pct": 86.5,
-          "n": 1857
-        },
-        {
-          "id": "S001185",
-          "pct": 35.0,
-          "n": 1797
+          "n": 1871
         },
         {
           "id": "F000481",
-          "pct": 34.9,
-          "n": 685
+          "pct": 35.5,
+          "n": 699
+        },
+        {
+          "id": "S001185",
+          "pct": 35.2,
+          "n": 1811
         }
       ],
       "committees": [
@@ -859,46 +859,46 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1967,
-        "cast": 1918,
+        "total": 1981,
+        "cast": 1932,
         "missed": 49,
         "missedPct": 2.5,
-        "partyVotes": 1332,
-        "withParty": 1259,
+        "partyVotes": 1338,
+        "withParty": 1264,
         "partyLinePct": 94.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
           "Congress": 335,
           "Economics and Public Finance": 335,
-          "Armed Forces and National Security": 183,
-          "Energy": 144,
+          "Armed Forces and National Security": 185,
+          "Energy": 145,
           "International Affairs": 144,
-          "Government Operations and Politics": 96,
-          "Crime and Law Enforcement": 70,
+          "Government Operations and Politics": 97,
+          "Crime and Law Enforcement": 71,
           "Finance and Financial Sector": 59,
           "Environmental Protection": 54,
           "Education": 47,
-          "Public Lands and Natural Resources": 45,
-          "Immigration": 42,
-          "Transportation and Public Works": 40,
+          "Public Lands and Natural Resources": 47,
+          "Immigration": 43,
+          "Transportation and Public Works": 41,
           "Commerce": 39,
           "Procedural": 38,
           "Emergency Management": 35,
           "Health": 32,
-          "Science, Technology, Communications": 26,
+          "Science, Technology, Communications": 27,
           "Taxation": 24,
           "Labor and Employment": 22,
           "Agriculture and Food": 17,
           "Law": 14,
           "Foreign Trade and International Finance": 11,
           "Native Americans": 11,
+          "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
           "Animals": 8,
           "Families": 8,
-          "Other": 8,
           "Arts, Culture, Religion": 7,
-          "Water Resources Development": 5,
+          "Water Resources Development": 6,
           "Social Welfare": 4,
           "Housing and Community Development": 3,
           "Sports and Recreation": 2
@@ -908,32 +908,32 @@
         {
           "id": "R000575",
           "pct": 96.2,
-          "n": 1840
+          "n": 1854
         },
         {
           "id": "S001220",
-          "pct": 95.9,
-          "n": 1863
+          "pct": 96.0,
+          "n": 1877
         },
         {
           "id": "P000609",
           "pct": 92.6,
-          "n": 1862
+          "n": 1876
         },
         {
           "id": "M001212",
-          "pct": 87.6,
-          "n": 1869
+          "pct": 87.5,
+          "n": 1883
         },
         {
           "id": "F000481",
-          "pct": 34.8,
-          "n": 690
+          "pct": 35.4,
+          "n": 704
         },
         {
           "id": "S001185",
-          "pct": 34.1,
-          "n": 1806
+          "pct": 34.3,
+          "n": 1820
         }
       ],
       "committees": [
@@ -1012,34 +1012,34 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1967,
-        "cast": 1934,
+        "total": 1981,
+        "cast": 1948,
         "missed": 33,
         "missedPct": 1.7,
-        "partyVotes": 1338,
-        "withParty": 1304,
-        "partyLinePct": 97.5,
+        "partyVotes": 1344,
+        "withParty": 1309,
+        "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
           "Economics and Public Finance": 336,
           "Congress": 334,
-          "Armed Forces and National Security": 185,
+          "Armed Forces and National Security": 187,
+          "Energy": 146,
           "International Affairs": 146,
-          "Energy": 145,
-          "Government Operations and Politics": 97,
-          "Crime and Law Enforcement": 73,
+          "Government Operations and Politics": 98,
+          "Crime and Law Enforcement": 74,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 54,
+          "Public Lands and Natural Resources": 49,
           "Education": 48,
-          "Public Lands and Natural Resources": 47,
-          "Immigration": 43,
-          "Transportation and Public Works": 41,
+          "Immigration": 44,
+          "Transportation and Public Works": 42,
           "Procedural": 38,
           "Commerce": 37,
           "Health": 35,
           "Emergency Management": 35,
-          "Science, Technology, Communications": 28,
+          "Science, Technology, Communications": 29,
           "Labor and Employment": 22,
           "Taxation": 20,
           "Agriculture and Food": 17,
@@ -1047,11 +1047,11 @@
           "Foreign Trade and International Finance": 11,
           "Native Americans": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
+          "Other": 10,
           "Animals": 8,
           "Families": 8,
           "Arts, Culture, Religion": 7,
-          "Other": 7,
-          "Water Resources Development": 5,
+          "Water Resources Development": 6,
           "Social Welfare": 5,
           "Housing and Community Development": 3,
           "Sports and Recreation": 2
@@ -1060,33 +1060,33 @@
       "agree": [
         {
           "id": "A000055",
-          "pct": 95.9,
-          "n": 1863
+          "pct": 96.0,
+          "n": 1877
         },
         {
           "id": "R000575",
-          "pct": 95.1,
-          "n": 1852
+          "pct": 95.2,
+          "n": 1866
         },
         {
           "id": "P000609",
           "pct": 94.8,
-          "n": 1877
+          "n": 1891
         },
         {
           "id": "M001212",
-          "pct": 90.2,
-          "n": 1880
+          "pct": 90.1,
+          "n": 1894
         },
         {
           "id": "F000481",
-          "pct": 34.7,
-          "n": 692
+          "pct": 35.3,
+          "n": 706
         },
         {
           "id": "S001185",
-          "pct": 31.6,
-          "n": 1818
+          "pct": 31.8,
+          "n": 1832
         }
       ],
       "committees": [
@@ -1179,46 +1179,46 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1967,
-        "cast": 1935,
+        "total": 1981,
+        "cast": 1949,
         "missed": 32,
         "missedPct": 1.6,
-        "partyVotes": 1331,
-        "withParty": 1318,
+        "partyVotes": 1337,
+        "withParty": 1324,
         "partyLinePct": 99.0,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
           "Economics and Public Finance": 338,
           "Congress": 337,
-          "Armed Forces and National Security": 180,
-          "Energy": 147,
+          "Armed Forces and National Security": 182,
+          "Energy": 148,
           "International Affairs": 145,
-          "Government Operations and Politics": 97,
-          "Crime and Law Enforcement": 73,
+          "Government Operations and Politics": 98,
+          "Crime and Law Enforcement": 74,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 54,
-          "Public Lands and Natural Resources": 48,
+          "Public Lands and Natural Resources": 50,
+          "Immigration": 44,
           "Commerce": 43,
-          "Immigration": 43,
-          "Transportation and Public Works": 40,
+          "Transportation and Public Works": 41,
           "Education": 40,
           "Procedural": 37,
           "Emergency Management": 35,
           "Health": 34,
-          "Science, Technology, Communications": 28,
+          "Science, Technology, Communications": 29,
           "Taxation": 25,
           "Labor and Employment": 22,
           "Agriculture and Food": 16,
           "Law": 14,
           "Foreign Trade and International Finance": 11,
           "Native Americans": 11,
+          "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
           "Animals": 8,
           "Families": 8,
-          "Other": 8,
           "Arts, Culture, Religion": 6,
-          "Water Resources Development": 5,
+          "Water Resources Development": 6,
           "Social Welfare": 5,
           "Housing and Community Development": 3,
           "Sports and Recreation": 2
@@ -1228,32 +1228,32 @@
         {
           "id": "S001220",
           "pct": 94.8,
-          "n": 1877
+          "n": 1891
         },
         {
           "id": "M001212",
-          "pct": 93.4,
-          "n": 1881
+          "pct": 93.3,
+          "n": 1895
         },
         {
           "id": "A000055",
           "pct": 92.6,
-          "n": 1862
+          "n": 1876
         },
         {
           "id": "R000575",
           "pct": 92.0,
-          "n": 1853
+          "n": 1867
         },
         {
           "id": "F000481",
-          "pct": 33.0,
-          "n": 700
+          "pct": 33.5,
+          "n": 714
         },
         {
           "id": "S001185",
-          "pct": 28.4,
-          "n": 1816
+          "pct": 28.6,
+          "n": 1830
         }
       ],
       "committees": [
@@ -1346,46 +1346,46 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1967,
-        "cast": 1875,
+        "total": 1981,
+        "cast": 1889,
         "missed": 92,
-        "missedPct": 4.7,
-        "partyVotes": 1290,
-        "withParty": 1256,
+        "missedPct": 4.6,
+        "partyVotes": 1296,
+        "withParty": 1262,
         "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-15",
+        "lastVote": "2026-12-16",
         "topics": {
           "Congress": 329,
           "Economics and Public Finance": 304,
-          "Armed Forces and National Security": 180,
-          "Energy": 146,
+          "Armed Forces and National Security": 182,
+          "Energy": 147,
           "International Affairs": 137,
-          "Government Operations and Politics": 94,
-          "Crime and Law Enforcement": 69,
+          "Government Operations and Politics": 95,
+          "Crime and Law Enforcement": 70,
           "Finance and Financial Sector": 63,
           "Environmental Protection": 52,
-          "Public Lands and Natural Resources": 48,
+          "Public Lands and Natural Resources": 50,
           "Education": 47,
-          "Immigration": 43,
+          "Immigration": 44,
           "Commerce": 42,
-          "Transportation and Public Works": 40,
+          "Transportation and Public Works": 41,
           "Procedural": 38,
           "Health": 33,
           "Emergency Management": 32,
-          "Science, Technology, Communications": 26,
+          "Science, Technology, Communications": 27,
           "Taxation": 25,
           "Labor and Employment": 21,
           "Agriculture and Food": 17,
           "Law": 13,
           "Native Americans": 11,
+          "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
           "Foreign Trade and International Finance": 10,
           "Animals": 8,
           "Families": 8,
-          "Other": 8,
           "Arts, Culture, Religion": 7,
-          "Water Resources Development": 5,
+          "Water Resources Development": 6,
           "Social Welfare": 4,
           "Housing and Community Development": 3,
           "Sports and Recreation": 2
@@ -1395,32 +1395,32 @@
         {
           "id": "F000481",
           "pct": 97.6,
-          "n": 697
+          "n": 711
         },
         {
           "id": "R000575",
-          "pct": 35.0,
-          "n": 1797
+          "pct": 35.2,
+          "n": 1811
         },
         {
           "id": "A000055",
-          "pct": 34.1,
-          "n": 1806
+          "pct": 34.3,
+          "n": 1820
         },
         {
           "id": "S001220",
-          "pct": 31.6,
-          "n": 1818
+          "pct": 31.8,
+          "n": 1832
         },
         {
           "id": "P000609",
-          "pct": 28.4,
-          "n": 1816
+          "pct": 28.6,
+          "n": 1830
         },
         {
           "id": "M001212",
-          "pct": 22.9,
-          "n": 1818
+          "pct": 23.1,
+          "n": 1832
         }
       ],
       "committees": [
