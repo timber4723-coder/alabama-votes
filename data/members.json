@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T10:41+00:00",
+  "updated": "2026-12-18T10:42+00:00",
   "since": 2023,
-  "houseVotes": 1981,
-  "senateVotes": 1664,
+  "houseVotes": 1983,
+  "senateVotes": 1666,
   "members": [
     {
       "id": "B001319",
@@ -23,15 +23,15 @@
         "contactForm": "https://www.britt.senate.gov/contact/"
       },
       "stats": {
-        "total": 1664,
-        "cast": 1599,
+        "total": 1666,
+        "cast": 1601,
         "missed": 65,
         "missedPct": 3.9,
         "partyVotes": 1374,
         "withParty": 1368,
         "partyLinePct": 99.6,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Nominations": 904,
           "Procedural": 255,
@@ -52,8 +52,8 @@
           "Foreign Trade and International Finance": 7,
           "Housing and Community Development": 7,
           "Education": 5,
+          "Agriculture and Food": 5,
           "Sports and Recreation": 5,
-          "Agriculture and Food": 4,
           "Social Welfare": 4,
           "Emergency Management": 3,
           "Labor and Employment": 2,
@@ -64,14 +64,15 @@
           "Other": 2,
           "Civil Rights and Liberties, Minority Issues": 1,
           "Water Resources Development": 1,
-          "Families": 1
+          "Families": 1,
+          "Law": 1
         }
       },
       "agree": [
         {
           "id": "T000278",
-          "pct": 95.8,
-          "n": 1489
+          "pct": 95.7,
+          "n": 1491
         }
       ],
       "committees": [
@@ -189,7 +190,7 @@
         ]
       },
       "billCounts": {
-        "sponsored": 51,
+        "sponsored": 52,
         "law": 2
       }
     },
@@ -212,15 +213,15 @@
         "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
       },
       "stats": {
-        "total": 1664,
-        "cast": 1539,
+        "total": 1666,
+        "cast": 1541,
         "missed": 125,
         "missedPct": 7.5,
         "partyVotes": 1322,
         "withParty": 1318,
         "partyLinePct": 99.7,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Nominations": 858,
           "Procedural": 253,
@@ -242,10 +243,10 @@
           "Housing and Community Development": 6,
           "Education": 5,
           "Sports and Recreation": 5,
+          "Agriculture and Food": 4,
           "Social Welfare": 4,
           "Labor and Employment": 3,
           "Emergency Management": 3,
-          "Agriculture and Food": 3,
           "Animals": 2,
           "Treaties": 2,
           "Commerce": 2,
@@ -253,14 +254,15 @@
           "Civil Rights and Liberties, Minority Issues": 1,
           "Water Resources Development": 1,
           "Families": 1,
-          "Other": 1
+          "Other": 1,
+          "Law": 1
         }
       },
       "agree": [
         {
           "id": "B001319",
-          "pct": 95.8,
-          "n": 1489
+          "pct": 95.7,
+          "n": 1491
         }
       ],
       "committees": [
@@ -381,15 +383,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1981,
-        "cast": 1952,
+        "total": 1983,
+        "cast": 1954,
         "missed": 29,
         "missedPct": 1.5,
         "partyVotes": 1344,
         "withParty": 1333,
         "partyLinePct": 99.2,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Congress": 338,
           "Economics and Public Finance": 338,
@@ -412,8 +414,8 @@
           "Taxation": 24,
           "Labor and Employment": 21,
           "Agriculture and Food": 16,
-          "Law": 14,
-          "Foreign Trade and International Finance": 11,
+          "Law": 15,
+          "Foreign Trade and International Finance": 12,
           "Native Americans": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
           "Other": 10,
@@ -430,32 +432,32 @@
         {
           "id": "P000609",
           "pct": 93.3,
-          "n": 1895
+          "n": 1897
         },
         {
           "id": "S001220",
           "pct": 90.1,
-          "n": 1894
+          "n": 1896
         },
         {
           "id": "A000055",
           "pct": 87.5,
-          "n": 1883
+          "n": 1885
         },
         {
           "id": "R000575",
           "pct": 86.5,
-          "n": 1871
+          "n": 1873
         },
         {
           "id": "F000481",
-          "pct": 29.2,
-          "n": 701
+          "pct": 29.4,
+          "n": 703
         },
         {
           "id": "S001185",
-          "pct": 23.1,
-          "n": 1832
+          "pct": 23.2,
+          "n": 1834
         }
       ],
       "committees": [
@@ -552,15 +554,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 740,
-        "cast": 727,
+        "total": 742,
+        "cast": 729,
         "missed": 13,
         "missedPct": 1.8,
         "partyVotes": 497,
         "withParty": 468,
         "partyLinePct": 94.2,
         "firstVote": "2025-01-03",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Congress": 174,
           "Economics and Public Finance": 71,
@@ -581,17 +583,17 @@
           "Other": 11,
           "Transportation and Public Works": 9,
           "Taxation": 9,
+          "Law": 8,
           "Health": 8,
           "Procedural": 7,
           "Emergency Management": 7,
-          "Law": 7,
           "Native Americans": 6,
           "Civil Rights and Liberties, Minority Issues": 5,
           "Families": 5,
           "Animals": 4,
+          "Foreign Trade and International Finance": 4,
           "Social Welfare": 3,
           "Water Resources Development": 3,
-          "Foreign Trade and International Finance": 3,
           "Housing and Community Development": 3,
           "Arts, Culture, Religion": 3,
           "Sports and Recreation": 2
@@ -601,32 +603,32 @@
         {
           "id": "S001185",
           "pct": 97.6,
-          "n": 711
+          "n": 713
         },
         {
           "id": "R000575",
-          "pct": 35.5,
-          "n": 699
+          "pct": 35.7,
+          "n": 701
         },
         {
           "id": "A000055",
-          "pct": 35.4,
-          "n": 704
-        },
-        {
-          "id": "S001220",
-          "pct": 35.3,
+          "pct": 35.6,
           "n": 706
         },
         {
+          "id": "S001220",
+          "pct": 35.5,
+          "n": 708
+        },
+        {
           "id": "P000609",
-          "pct": 33.5,
-          "n": 714
+          "pct": 33.7,
+          "n": 716
         },
         {
           "id": "M001212",
-          "pct": 29.2,
-          "n": 701
+          "pct": 29.4,
+          "n": 703
         }
       ],
       "committees": [
@@ -719,15 +721,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1981,
-        "cast": 1924,
+        "total": 1983,
+        "cast": 1926,
         "missed": 57,
         "missedPct": 2.9,
         "partyVotes": 1330,
         "withParty": 1244,
         "partyLinePct": 93.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Congress": 331,
           "Economics and Public Finance": 329,
@@ -750,8 +752,8 @@
           "Taxation": 24,
           "Labor and Employment": 21,
           "Agriculture and Food": 17,
-          "Law": 13,
-          "Foreign Trade and International Finance": 11,
+          "Law": 14,
+          "Foreign Trade and International Finance": 12,
           "Native Americans": 11,
           "Other": 10,
           "Civil Rights and Liberties, Minority Issues": 9,
@@ -768,32 +770,32 @@
         {
           "id": "A000055",
           "pct": 96.2,
-          "n": 1854
+          "n": 1856
         },
         {
           "id": "S001220",
           "pct": 95.2,
-          "n": 1866
+          "n": 1868
         },
         {
           "id": "P000609",
           "pct": 92.0,
-          "n": 1867
+          "n": 1869
         },
         {
           "id": "M001212",
           "pct": 86.5,
-          "n": 1871
+          "n": 1873
         },
         {
           "id": "F000481",
-          "pct": 35.5,
-          "n": 699
+          "pct": 35.7,
+          "n": 701
         },
         {
           "id": "S001185",
-          "pct": 35.2,
-          "n": 1811
+          "pct": 35.3,
+          "n": 1813
         }
       ],
       "committees": [
@@ -859,15 +861,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1981,
-        "cast": 1932,
+        "total": 1983,
+        "cast": 1934,
         "missed": 49,
         "missedPct": 2.5,
         "partyVotes": 1338,
         "withParty": 1264,
         "partyLinePct": 94.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Congress": 335,
           "Economics and Public Finance": 335,
@@ -890,8 +892,8 @@
           "Taxation": 24,
           "Labor and Employment": 22,
           "Agriculture and Food": 17,
-          "Law": 14,
-          "Foreign Trade and International Finance": 11,
+          "Law": 15,
+          "Foreign Trade and International Finance": 12,
           "Native Americans": 11,
           "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
@@ -908,32 +910,32 @@
         {
           "id": "R000575",
           "pct": 96.2,
-          "n": 1854
+          "n": 1856
         },
         {
           "id": "S001220",
           "pct": 96.0,
-          "n": 1877
+          "n": 1879
         },
         {
           "id": "P000609",
-          "pct": 92.6,
-          "n": 1876
+          "pct": 92.7,
+          "n": 1878
         },
         {
           "id": "M001212",
           "pct": 87.5,
-          "n": 1883
+          "n": 1885
         },
         {
           "id": "F000481",
-          "pct": 35.4,
-          "n": 704
+          "pct": 35.6,
+          "n": 706
         },
         {
           "id": "S001185",
-          "pct": 34.3,
-          "n": 1820
+          "pct": 34.4,
+          "n": 1822
         }
       ],
       "committees": [
@@ -1012,15 +1014,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1981,
-        "cast": 1948,
+        "total": 1983,
+        "cast": 1950,
         "missed": 33,
         "missedPct": 1.7,
         "partyVotes": 1344,
         "withParty": 1309,
         "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Economics and Public Finance": 336,
           "Congress": 334,
@@ -1043,8 +1045,8 @@
           "Labor and Employment": 22,
           "Taxation": 20,
           "Agriculture and Food": 17,
-          "Law": 14,
-          "Foreign Trade and International Finance": 11,
+          "Law": 15,
+          "Foreign Trade and International Finance": 12,
           "Native Americans": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
           "Other": 10,
@@ -1061,32 +1063,32 @@
         {
           "id": "A000055",
           "pct": 96.0,
-          "n": 1877
+          "n": 1879
         },
         {
           "id": "R000575",
           "pct": 95.2,
-          "n": 1866
+          "n": 1868
         },
         {
           "id": "P000609",
           "pct": 94.8,
-          "n": 1891
+          "n": 1893
         },
         {
           "id": "M001212",
           "pct": 90.1,
-          "n": 1894
+          "n": 1896
         },
         {
           "id": "F000481",
-          "pct": 35.3,
-          "n": 706
+          "pct": 35.5,
+          "n": 708
         },
         {
           "id": "S001185",
-          "pct": 31.8,
-          "n": 1832
+          "pct": 31.9,
+          "n": 1834
         }
       ],
       "committees": [
@@ -1179,15 +1181,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1981,
-        "cast": 1949,
+        "total": 1983,
+        "cast": 1951,
         "missed": 32,
         "missedPct": 1.6,
         "partyVotes": 1337,
         "withParty": 1324,
         "partyLinePct": 99.0,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Economics and Public Finance": 338,
           "Congress": 337,
@@ -1210,8 +1212,8 @@
           "Taxation": 25,
           "Labor and Employment": 22,
           "Agriculture and Food": 16,
-          "Law": 14,
-          "Foreign Trade and International Finance": 11,
+          "Law": 15,
+          "Foreign Trade and International Finance": 12,
           "Native Americans": 11,
           "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
@@ -1228,32 +1230,32 @@
         {
           "id": "S001220",
           "pct": 94.8,
-          "n": 1891
+          "n": 1893
         },
         {
           "id": "M001212",
           "pct": 93.3,
-          "n": 1895
+          "n": 1897
         },
         {
           "id": "A000055",
-          "pct": 92.6,
-          "n": 1876
+          "pct": 92.7,
+          "n": 1878
         },
         {
           "id": "R000575",
           "pct": 92.0,
-          "n": 1867
+          "n": 1869
         },
         {
           "id": "F000481",
-          "pct": 33.5,
-          "n": 714
+          "pct": 33.7,
+          "n": 716
         },
         {
           "id": "S001185",
-          "pct": 28.6,
-          "n": 1830
+          "pct": 28.7,
+          "n": 1832
         }
       ],
       "committees": [
@@ -1346,15 +1348,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1981,
-        "cast": 1889,
+        "total": 1983,
+        "cast": 1891,
         "missed": 92,
         "missedPct": 4.6,
         "partyVotes": 1296,
         "withParty": 1262,
         "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-16",
+        "lastVote": "2026-12-17",
         "topics": {
           "Congress": 329,
           "Economics and Public Finance": 304,
@@ -1377,11 +1379,11 @@
           "Taxation": 25,
           "Labor and Employment": 21,
           "Agriculture and Food": 17,
-          "Law": 13,
+          "Law": 14,
+          "Foreign Trade and International Finance": 11,
           "Native Americans": 11,
           "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
-          "Foreign Trade and International Finance": 10,
           "Animals": 8,
           "Families": 8,
           "Arts, Culture, Religion": 7,
@@ -1395,32 +1397,32 @@
         {
           "id": "F000481",
           "pct": 97.6,
-          "n": 711
+          "n": 713
         },
         {
           "id": "R000575",
-          "pct": 35.2,
-          "n": 1811
+          "pct": 35.3,
+          "n": 1813
         },
         {
           "id": "A000055",
-          "pct": 34.3,
-          "n": 1820
+          "pct": 34.4,
+          "n": 1822
         },
         {
           "id": "S001220",
-          "pct": 31.8,
-          "n": 1832
+          "pct": 31.9,
+          "n": 1834
         },
         {
           "id": "P000609",
-          "pct": 28.6,
-          "n": 1830
+          "pct": 28.7,
+          "n": 1832
         },
         {
           "id": "M001212",
-          "pct": 23.1,
-          "n": 1832
+          "pct": 23.2,
+          "n": 1834
         }
       ],
       "committees": [
