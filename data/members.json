@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T10:42+00:00",
+  "updated": "2026-12-19T10:35+00:00",
   "since": 2023,
   "houseVotes": 1983,
-  "senateVotes": 1666,
+  "senateVotes": 1678,
   "members": [
     {
       "id": "B001319",
@@ -23,17 +23,17 @@
         "contactForm": "https://www.britt.senate.gov/contact/"
       },
       "stats": {
-        "total": 1666,
-        "cast": 1601,
+        "total": 1678,
+        "cast": 1613,
         "missed": 65,
         "missedPct": 3.9,
-        "partyVotes": 1374,
-        "withParty": 1368,
+        "partyVotes": 1385,
+        "withParty": 1379,
         "partyLinePct": 99.6,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-18",
         "topics": {
-          "Nominations": 904,
+          "Nominations": 915,
           "Procedural": 255,
           "Economics and Public Finance": 128,
           "International Affairs": 57,
@@ -51,8 +51,8 @@
           "Crime and Law Enforcement": 7,
           "Foreign Trade and International Finance": 7,
           "Housing and Community Development": 7,
+          "Agriculture and Food": 6,
           "Education": 5,
-          "Agriculture and Food": 5,
           "Sports and Recreation": 5,
           "Social Welfare": 4,
           "Emergency Management": 3,
@@ -72,7 +72,7 @@
         {
           "id": "T000278",
           "pct": 95.7,
-          "n": 1491
+          "n": 1503
         }
       ],
       "committees": [
@@ -213,17 +213,17 @@
         "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
       },
       "stats": {
-        "total": 1666,
-        "cast": 1541,
+        "total": 1678,
+        "cast": 1553,
         "missed": 125,
-        "missedPct": 7.5,
-        "partyVotes": 1322,
-        "withParty": 1318,
+        "missedPct": 7.4,
+        "partyVotes": 1333,
+        "withParty": 1329,
         "partyLinePct": 99.7,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-18",
         "topics": {
-          "Nominations": 858,
+          "Nominations": 869,
           "Procedural": 253,
           "Economics and Public Finance": 130,
           "International Affairs": 53,
@@ -242,8 +242,8 @@
           "Foreign Trade and International Finance": 7,
           "Housing and Community Development": 6,
           "Education": 5,
+          "Agriculture and Food": 5,
           "Sports and Recreation": 5,
-          "Agriculture and Food": 4,
           "Social Welfare": 4,
           "Labor and Employment": 3,
           "Emergency Management": 3,
@@ -262,7 +262,7 @@
         {
           "id": "B001319",
           "pct": 95.7,
-          "n": 1491
+          "n": 1503
         }
       ],
       "committees": [
