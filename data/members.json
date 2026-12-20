@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T10:35+00:00",
+  "updated": "2026-12-20T10:22+00:00",
   "since": 2023,
   "houseVotes": 1983,
-  "senateVotes": 1678,
+  "senateVotes": 1690,
   "members": [
     {
       "id": "B001319",
@@ -23,24 +23,24 @@
         "contactForm": "https://www.britt.senate.gov/contact/"
       },
       "stats": {
-        "total": 1678,
-        "cast": 1613,
+        "total": 1690,
+        "cast": 1625,
         "missed": 65,
-        "missedPct": 3.9,
-        "partyVotes": 1385,
-        "withParty": 1379,
+        "missedPct": 3.8,
+        "partyVotes": 1394,
+        "withParty": 1388,
         "partyLinePct": 99.6,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-18",
+        "lastVote": "2026-12-20",
         "topics": {
-          "Nominations": 915,
+          "Nominations": 923,
           "Procedural": 255,
           "Economics and Public Finance": 128,
           "International Affairs": 57,
           "Environmental Protection": 33,
-          "Armed Forces and National Security": 24,
+          "Armed Forces and National Security": 25,
+          "Public Lands and Natural Resources": 22,
           "Transportation and Public Works": 22,
-          "Public Lands and Natural Resources": 21,
           "Finance and Financial Sector": 19,
           "Congress": 19,
           "Energy": 16,
@@ -50,10 +50,10 @@
           "Taxation": 8,
           "Crime and Law Enforcement": 7,
           "Foreign Trade and International Finance": 7,
+          "Sports and Recreation": 7,
           "Housing and Community Development": 7,
           "Agriculture and Food": 6,
           "Education": 5,
-          "Sports and Recreation": 5,
           "Social Welfare": 4,
           "Emergency Management": 3,
           "Labor and Employment": 2,
@@ -71,8 +71,8 @@
       "agree": [
         {
           "id": "T000278",
-          "pct": 95.7,
-          "n": 1503
+          "pct": 95.8,
+          "n": 1515
         }
       ],
       "committees": [
@@ -213,25 +213,25 @@
         "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/"
       },
       "stats": {
-        "total": 1678,
-        "cast": 1553,
+        "total": 1690,
+        "cast": 1565,
         "missed": 125,
         "missedPct": 7.4,
-        "partyVotes": 1333,
-        "withParty": 1329,
+        "partyVotes": 1342,
+        "withParty": 1338,
         "partyLinePct": 99.7,
         "firstVote": "2023-01-23",
-        "lastVote": "2026-12-18",
+        "lastVote": "2026-12-20",
         "topics": {
-          "Nominations": 869,
+          "Nominations": 877,
           "Procedural": 253,
           "Economics and Public Finance": 130,
           "International Affairs": 53,
           "Environmental Protection": 33,
-          "Armed Forces and National Security": 24,
+          "Armed Forces and National Security": 25,
           "Transportation and Public Works": 22,
+          "Public Lands and Natural Resources": 19,
           "Finance and Financial Sector": 19,
-          "Public Lands and Natural Resources": 18,
           "Congress": 16,
           "Energy": 15,
           "Immigration": 14,
@@ -240,10 +240,10 @@
           "Taxation": 8,
           "Crime and Law Enforcement": 7,
           "Foreign Trade and International Finance": 7,
+          "Sports and Recreation": 7,
           "Housing and Community Development": 6,
           "Education": 5,
           "Agriculture and Food": 5,
-          "Sports and Recreation": 5,
           "Social Welfare": 4,
           "Labor and Employment": 3,
           "Emergency Management": 3,
@@ -261,8 +261,8 @@
       "agree": [
         {
           "id": "B001319",
-          "pct": 95.7,
-          "n": 1503
+          "pct": 95.8,
+          "n": 1515
         }
       ],
       "committees": [
