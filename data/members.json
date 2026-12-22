@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T10:54+00:00",
+  "updated": "2026-12-22T10:33+00:00",
   "since": 2023,
-  "houseVotes": 1983,
+  "houseVotes": 1986,
   "senateVotes": 1690,
   "members": [
     {
@@ -383,15 +383,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1983,
-        "cast": 1954,
+        "total": 1986,
+        "cast": 1957,
         "missed": 29,
         "missedPct": 1.5,
-        "partyVotes": 1344,
-        "withParty": 1333,
+        "partyVotes": 1346,
+        "withParty": 1335,
         "partyLinePct": 99.2,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-21",
         "topics": {
           "Congress": 338,
           "Economics and Public Finance": 338,
@@ -402,7 +402,7 @@
           "Crime and Law Enforcement": 74,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 51,
-          "Public Lands and Natural Resources": 50,
+          "Public Lands and Natural Resources": 51,
           "Education": 47,
           "Immigration": 44,
           "Transportation and Public Works": 42,
@@ -415,7 +415,7 @@
           "Labor and Employment": 21,
           "Agriculture and Food": 16,
           "Law": 15,
-          "Foreign Trade and International Finance": 12,
+          "Foreign Trade and International Finance": 14,
           "Native Americans": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
           "Other": 10,
@@ -432,27 +432,27 @@
         {
           "id": "P000609",
           "pct": 93.3,
-          "n": 1897
+          "n": 1900
         },
         {
           "id": "S001220",
           "pct": 90.1,
-          "n": 1896
+          "n": 1899
         },
         {
           "id": "A000055",
-          "pct": 87.5,
-          "n": 1885
+          "pct": 87.6,
+          "n": 1888
         },
         {
           "id": "R000575",
           "pct": 86.5,
-          "n": 1873
+          "n": 1876
         },
         {
           "id": "F000481",
-          "pct": 29.4,
-          "n": 703
+          "pct": 29.5,
+          "n": 706
         },
         {
           "id": "S001185",
@@ -554,15 +554,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 742,
-        "cast": 729,
+        "total": 745,
+        "cast": 732,
         "missed": 13,
-        "missedPct": 1.8,
-        "partyVotes": 497,
-        "withParty": 468,
+        "missedPct": 1.7,
+        "partyVotes": 499,
+        "withParty": 470,
         "partyLinePct": 94.2,
         "firstVote": "2025-01-03",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-21",
         "topics": {
           "Congress": 174,
           "Economics and Public Finance": 71,
@@ -570,7 +570,7 @@
           "Energy": 40,
           "Crime and Law Enforcement": 35,
           "Environmental Protection": 33,
-          "Public Lands and Natural Resources": 31,
+          "Public Lands and Natural Resources": 32,
           "Government Operations and Politics": 29,
           "International Affairs": 27,
           "Finance and Financial Sector": 27,
@@ -588,10 +588,10 @@
           "Procedural": 7,
           "Emergency Management": 7,
           "Native Americans": 6,
+          "Foreign Trade and International Finance": 6,
           "Civil Rights and Liberties, Minority Issues": 5,
           "Families": 5,
           "Animals": 4,
-          "Foreign Trade and International Finance": 4,
           "Social Welfare": 3,
           "Water Resources Development": 3,
           "Housing and Community Development": 3,
@@ -608,27 +608,27 @@
         {
           "id": "R000575",
           "pct": 35.7,
-          "n": 701
+          "n": 704
         },
         {
           "id": "A000055",
-          "pct": 35.6,
-          "n": 706
+          "pct": 35.5,
+          "n": 709
         },
         {
           "id": "S001220",
-          "pct": 35.5,
-          "n": 708
+          "pct": 35.4,
+          "n": 711
         },
         {
           "id": "P000609",
           "pct": 33.7,
-          "n": 716
+          "n": 719
         },
         {
           "id": "M001212",
-          "pct": 29.4,
-          "n": 703
+          "pct": 29.5,
+          "n": 706
         }
       ],
       "committees": [
@@ -721,15 +721,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1983,
-        "cast": 1926,
+        "total": 1986,
+        "cast": 1929,
         "missed": 57,
         "missedPct": 2.9,
-        "partyVotes": 1330,
-        "withParty": 1244,
+        "partyVotes": 1332,
+        "withParty": 1246,
         "partyLinePct": 93.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-21",
         "topics": {
           "Congress": 331,
           "Economics and Public Finance": 329,
@@ -740,7 +740,7 @@
           "Crime and Law Enforcement": 72,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 54,
-          "Public Lands and Natural Resources": 49,
+          "Public Lands and Natural Resources": 50,
           "Education": 47,
           "Immigration": 44,
           "Transportation and Public Works": 41,
@@ -752,8 +752,8 @@
           "Taxation": 24,
           "Labor and Employment": 21,
           "Agriculture and Food": 17,
+          "Foreign Trade and International Finance": 14,
           "Law": 14,
-          "Foreign Trade and International Finance": 12,
           "Native Americans": 11,
           "Other": 10,
           "Civil Rights and Liberties, Minority Issues": 9,
@@ -770,27 +770,27 @@
         {
           "id": "A000055",
           "pct": 96.2,
-          "n": 1856
+          "n": 1859
         },
         {
           "id": "S001220",
           "pct": 95.2,
-          "n": 1868
+          "n": 1871
         },
         {
           "id": "P000609",
           "pct": 92.0,
-          "n": 1869
+          "n": 1872
         },
         {
           "id": "M001212",
           "pct": 86.5,
-          "n": 1873
+          "n": 1876
         },
         {
           "id": "F000481",
           "pct": 35.7,
-          "n": 701
+          "n": 704
         },
         {
           "id": "S001185",
@@ -861,15 +861,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1983,
-        "cast": 1934,
+        "total": 1986,
+        "cast": 1937,
         "missed": 49,
         "missedPct": 2.5,
-        "partyVotes": 1338,
-        "withParty": 1264,
+        "partyVotes": 1340,
+        "withParty": 1266,
         "partyLinePct": 94.5,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-21",
         "topics": {
           "Congress": 335,
           "Economics and Public Finance": 335,
@@ -880,8 +880,8 @@
           "Crime and Law Enforcement": 71,
           "Finance and Financial Sector": 59,
           "Environmental Protection": 54,
+          "Public Lands and Natural Resources": 48,
           "Education": 47,
-          "Public Lands and Natural Resources": 47,
           "Immigration": 43,
           "Transportation and Public Works": 41,
           "Commerce": 39,
@@ -893,7 +893,7 @@
           "Labor and Employment": 22,
           "Agriculture and Food": 17,
           "Law": 15,
-          "Foreign Trade and International Finance": 12,
+          "Foreign Trade and International Finance": 14,
           "Native Americans": 11,
           "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
@@ -910,27 +910,27 @@
         {
           "id": "R000575",
           "pct": 96.2,
-          "n": 1856
+          "n": 1859
         },
         {
           "id": "S001220",
           "pct": 96.0,
-          "n": 1879
+          "n": 1882
         },
         {
           "id": "P000609",
           "pct": 92.7,
-          "n": 1878
+          "n": 1881
         },
         {
           "id": "M001212",
-          "pct": 87.5,
-          "n": 1885
+          "pct": 87.6,
+          "n": 1888
         },
         {
           "id": "F000481",
-          "pct": 35.6,
-          "n": 706
+          "pct": 35.5,
+          "n": 709
         },
         {
           "id": "S001185",
@@ -1014,15 +1014,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1983,
-        "cast": 1950,
+        "total": 1986,
+        "cast": 1953,
         "missed": 33,
         "missedPct": 1.7,
-        "partyVotes": 1344,
-        "withParty": 1309,
+        "partyVotes": 1346,
+        "withParty": 1311,
         "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-21",
         "topics": {
           "Economics and Public Finance": 336,
           "Congress": 334,
@@ -1033,7 +1033,7 @@
           "Crime and Law Enforcement": 74,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 54,
-          "Public Lands and Natural Resources": 49,
+          "Public Lands and Natural Resources": 50,
           "Education": 48,
           "Immigration": 44,
           "Transportation and Public Works": 42,
@@ -1046,7 +1046,7 @@
           "Taxation": 20,
           "Agriculture and Food": 17,
           "Law": 15,
-          "Foreign Trade and International Finance": 12,
+          "Foreign Trade and International Finance": 14,
           "Native Americans": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
           "Other": 10,
@@ -1063,27 +1063,27 @@
         {
           "id": "A000055",
           "pct": 96.0,
-          "n": 1879
+          "n": 1882
         },
         {
           "id": "R000575",
           "pct": 95.2,
-          "n": 1868
+          "n": 1871
         },
         {
           "id": "P000609",
           "pct": 94.8,
-          "n": 1893
+          "n": 1896
         },
         {
           "id": "M001212",
           "pct": 90.1,
-          "n": 1896
+          "n": 1899
         },
         {
           "id": "F000481",
-          "pct": 35.5,
-          "n": 708
+          "pct": 35.4,
+          "n": 711
         },
         {
           "id": "S001185",
@@ -1181,15 +1181,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1983,
-        "cast": 1951,
+        "total": 1986,
+        "cast": 1954,
         "missed": 32,
         "missedPct": 1.6,
-        "partyVotes": 1337,
-        "withParty": 1324,
+        "partyVotes": 1339,
+        "withParty": 1326,
         "partyLinePct": 99.0,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-21",
         "topics": {
           "Economics and Public Finance": 338,
           "Congress": 337,
@@ -1200,7 +1200,7 @@
           "Crime and Law Enforcement": 74,
           "Finance and Financial Sector": 62,
           "Environmental Protection": 54,
-          "Public Lands and Natural Resources": 50,
+          "Public Lands and Natural Resources": 51,
           "Immigration": 44,
           "Commerce": 43,
           "Transportation and Public Works": 41,
@@ -1213,7 +1213,7 @@
           "Labor and Employment": 22,
           "Agriculture and Food": 16,
           "Law": 15,
-          "Foreign Trade and International Finance": 12,
+          "Foreign Trade and International Finance": 14,
           "Native Americans": 11,
           "Other": 11,
           "Civil Rights and Liberties, Minority Issues": 10,
@@ -1230,27 +1230,27 @@
         {
           "id": "S001220",
           "pct": 94.8,
-          "n": 1893
+          "n": 1896
         },
         {
           "id": "M001212",
           "pct": 93.3,
-          "n": 1897
+          "n": 1900
         },
         {
           "id": "A000055",
           "pct": 92.7,
-          "n": 1878
+          "n": 1881
         },
         {
           "id": "R000575",
           "pct": 92.0,
-          "n": 1869
+          "n": 1872
         },
         {
           "id": "F000481",
           "pct": 33.7,
-          "n": 716
+          "n": 719
         },
         {
           "id": "S001185",
@@ -1348,15 +1348,15 @@
         "contactForm": null
       },
       "stats": {
-        "total": 1983,
+        "total": 1986,
         "cast": 1891,
-        "missed": 92,
-        "missedPct": 4.6,
+        "missed": 95,
+        "missedPct": 4.8,
         "partyVotes": 1296,
         "withParty": 1262,
         "partyLinePct": 97.4,
         "firstVote": "2023-01-03",
-        "lastVote": "2026-12-17",
+        "lastVote": "2026-12-21",
         "topics": {
           "Congress": 329,
           "Economics and Public Finance": 304,
